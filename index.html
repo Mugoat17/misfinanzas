@@ -15,7 +15,7 @@
 <script>
 /* Mis Finanzas en GitHub Pages: reemplaza google.script.run por llamadas a la API de Apps Script */
 window.MF_API = "https://script.google.com/macros/s/AKfycbzOKINMfOnmsswO-fRz6DSMw8KZnthPzPzbpmkLAP1lsN0MbICcsejursnOXVp3t6NZ/exec";
-window.MF_VERSION = "2026.11.23-1430";
+window.MF_VERSION = "2026.11.29-1130";
 (function(){
   if (window.google && google.script) return;
   try { if (/[?&]nuevaclave/.test(location.search)) { localStorage.removeItem('mfToken'); history.replaceState(null, '', location.pathname); } } catch(e) {}   // ?nuevaclave → vuelve a pedir la clave
@@ -1588,10 +1588,12 @@ function etiquetaPeriodo(){
 /* Ingresos reales (hoja Ingresos). Meses sin cartola aún → promedio de tus últimos sueldos. */
 let privListo=false;
 let ingMes={}, ingIni=null, ingFin=null, sueldoProm=0;
+/* Traspaso entre tus cuentas (hoja Ingresos, Tipo "Traspaso", Cuenta = destino, Detalle "desde <cuenta>"): no es ingreso, solo mueve saldo */
+const esTraspaso=i=>/^traspas/i.test(String(i.tipo||'').trim());
 function prepIngresos(){
   // Presupuesto "mes adelantado": el sueldo que llega a fin de mes (día ≥ 20) es la plata con la que vives el mes siguiente.
   const adel=D.config.sueldoAdelantado!==false;
-  ingMes={}; (D.ingresos||[]).forEach(i=>{let k=mesKey(i.fecha);
+  ingMes={}; (D.ingresos||[]).filter(i=>!esTraspaso(i)).forEach(i=>{let k=mesKey(i.fecha);
     if(adel&&i.tipo==='Sueldo'&&+i.fecha.slice(8,10)>=20) k=sumarMeses(k,1);
     ingMes[k]=(ingMes[k]||0)+i.monto;});
   const ks=Object.keys(ingMes).sort(); ingIni=ks[0]||null; ingFin=ks[ks.length-1]||null;
@@ -2278,6 +2280,7 @@ function movsCuentaDesde(b,f){   // f = 'yyyy-mm-dd HH:MM' del saldo informado
   const out=[];
   D.movimientos.filter(m=>m.tipo!=='Crédito'&&bancoDe(m.tarjeta)===b&&despues(m.fecha)).forEach(m=>out.push(-m.valor));
   (D.ingresos||[]).filter(i=>bancoDe(i.cuenta)===b&&despues(i.fecha)).forEach(i=>out.push(+i.monto));
+  (D.ingresos||[]).filter(i=>esTraspaso(i)&&despues(i.fecha)).forEach(i=>{ const m=String(i.detalle||'').match(/desde (la )?(cuenta )?([^·,.;()]+)/i); if(m&&cuentaDeTexto(m[3],'')===b) out.push(-i.monto); });
   // abonos a la tarjeta: salen de la cuenta que dice la nota ("desde FAN"), si no, de la cuenta del mismo banco
   (D.abonos||[]).filter(a=>despues(a.fecha)).forEach(a=>{ const m=String(a.nota||'').match(/desde (la )?(cuenta )?([^·,.;()]+)/i);
     const def=/santander/i.test(a.tarjeta)?'santander':'bancochile'; if(cuentaDeTexto(m?m[3]:'',def)===b) out.push(-a.monto); });
