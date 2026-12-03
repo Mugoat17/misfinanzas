@@ -15,7 +15,7 @@
 <script>
 /* Mis Finanzas en GitHub Pages: reemplaza google.script.run por llamadas a la API de Apps Script */
 window.MF_API = "https://script.google.com/macros/s/AKfycbzOKINMfOnmsswO-fRz6DSMw8KZnthPzPzbpmkLAP1lsN0MbICcsejursnOXVp3t6NZ/exec";
-window.MF_VERSION = "2026.12.03-1330";
+window.MF_VERSION = "2026.12.03-1430";
 (function(){
   if (window.google && google.script) return;
   try { if (/[?&]nuevaclave/.test(location.search)) { localStorage.removeItem('mfToken'); history.replaceState(null, '', location.pathname); } } catch(e) {}   // ?nuevaclave → vuelve a pedir la clave
@@ -1718,7 +1718,7 @@ const DEPA={
         ['2027-06',9423000],['2027-07',11301000],['2027-08',13179000],['2027-09',15057000],['2027-10',16935000],['2027-11',18813000]],
   rutas:{
     A:{sub:'Calificas dentro del 90% del Registro Social de Hogares: postulas al DS1 Tramo 4.000 (hasta 400 UF de subsidio).',hitos:[
-      {iso:'2026-11-30',cuando:'Nov 2026',ic:'📝',tit:'Paso 0: dejar todo listo',txt:'Registro Social de Hogares, ahorro en la Cuenta Ahorro Vivienda y pre-evaluación del crédito.'},
+      {iso:'2026-12-31',cuando:'Dic 2026',ic:'📝',tit:'Paso 0: dejar todo listo',txt:'Registro Social de Hogares, llamar a MINVU ALÓ, pre-evaluación del hipotecario y cotizar deptos.'},
       {iso:'2026-12-01',cuando:'Dic 2026',ic:'🧾',tit:'Empieza la exención de IVA',txt:'Cotizar deptos en stock (con recepción final) en Ñuñoa y Providencia, sin firmar nada.'},
       {iso:'2027-01-25',cuando:'25 ene 2027',ic:'🏦',tit:'La Cuenta Ahorro Vivienda cumple 12 meses',txt:'Abierta el 25-01-2026 en BancoEstado.'},
       {iso:'2027-01-29',cuando:'Ene 2027 (hipótesis)',ic:'🎁',tit:'Bono de seguridad + finiquito de vacaciones',txt:'~$300.000 + ~$580.000, menos ~$130.000 de los últimos dólares: ~$750.000 a la Cuenta Ahorro Vivienda.'},
@@ -1730,7 +1730,7 @@ const DEPA={
       {iso:'2027-11-30',cuando:'Hasta 30 nov 2027',ic:'✍️',tit:'Firmar la promesa',txt:'Último día para que la promesa cuente para la exención de IVA.',critico:true},
       {iso:'2028-05-31',cuando:'Hasta 31 may 2028',ic:'🏠',tit:'Escriturar con FOGAES',txt:'FOGAES y el subsidio a la tasa rigen hasta esa fecha.',critico:true}]},
     B:{sub:'Quedas sobre el 90% del Registro Social de Hogares: compras sin DS1, con FOGAES + subsidio a la tasa.',hitos:[
-      {iso:'2026-11-30',cuando:'Nov 2026',ic:'📝',tit:'Paso 0: dejar todo listo',txt:'Registro Social de Hogares, ahorro en la Cuenta Ahorro Vivienda y pre-evaluación del crédito.'},
+      {iso:'2026-12-31',cuando:'Dic 2026',ic:'📝',tit:'Paso 0: dejar todo listo',txt:'Registro Social de Hogares, llamar a MINVU ALÓ, pre-evaluación del hipotecario y cotizar deptos.'},
       {iso:'2026-12-01',cuando:'Dic 2026',ic:'🧾',tit:'Empieza la exención de IVA',txt:'Cotizar deptos en stock con IVA exento, sin firmar nada.'},
       {iso:'2027-02-27',cuando:'Feb 2027',ic:'🛳️',tit:'Vuelves del viaje: el ahorro vuelve al Depa',txt:'Desde el sueldo de fin de febrero, ~$1,7–1,9M al mes (marzo a mayo con viajes a Santiago, también uno de B cada mes).'},
       {iso:'2027-06-30',cuando:'Desde jun 2027',ic:'🔑',tit:'Pie listo: comprar con FOGAES + subsidio a la tasa',txt:'Para subir el pie, suma parte de la plata de amoblar.',pie:true},
@@ -1739,17 +1739,21 @@ const DEPA={
       {iso:'2028-05-31',cuando:'Hasta 31 may 2028',ic:'🏠',tit:'Escriturar con FOGAES',txt:'Vigencia de FOGAES y subsidio a la tasa.',critico:true}]}
   },
   tareas:[
-    {g:'Paso 0 · noviembre 2026',id:'rsh',t:'Inscribirte o revisar tu tramo en el Registro Social de Hogares',d:'Para el DS1 tienes que estar dentro del 90%. Por renta y por vivir solo podrías quedar fuera. <a href="https://www.registrosocial.gob.cl" target="_blank" rel="noopener">registrosocial.gob.cl</a>'},
-    {g:'Paso 0 · noviembre 2026',id:'cav',t:'Depositar el ahorro mensual en la Cuenta Ahorro Vivienda (BancoEstado)',d:'No en una cuenta normal: esas lucas sirven a la vez de pie y de ahorro para el DS1.'},
-    {g:'Paso 0 · noviembre 2026',id:'preeval',t:'Pedir la pre-evaluación del crédito hipotecario',d:'Para saber cuánto te prestan de verdad (con ~$2M podría acercarse a 3.000 UF).'},
-    {g:'Desde diciembre 2026',id:'cotizar',t:'Cotizar deptos en stock en Ñuñoa y Providencia',d:'Con recepción municipal anterior al 17-10-2026 y en primera venta (IVA exento). Sin firmar nada.'},
-    {g:'Por confirmar',id:'cLlamado',t:'Fecha y condiciones del 1er llamado DS1 2027',d:'Supuesto como en 2026: ahorro depositado hasta el 29-05, postulación 16–30 jun, resultados 30-09. Confirmar cuando el Minvu publique el calendario 2027, y en el Serviu que se acepte ahorro que viene de un crédito. Tu cuenta cumple 12 meses el 25-01-2027.',r:'A'},
-    {g:'Por confirmar',id:'cCredito',t:'Crédito de consumo ~$850.000 para el cierre de mayo',d:'Cotizar en Santander o BancoEstado (no avance de tarjeta). Preguntar al ejecutivo si afecta la pre-evaluación del hipotecario. Pedirlo a mediados de mayo y pagarlo con el sueldo de junio.',r:'A'},
-    {g:'Por confirmar',id:'cIva',t:'¿Se puede combinar la exención de IVA con el DS1?',d:'Consultar al vendedor y al Serviu.',r:'A'},
-    {g:'Por confirmar',id:'cPromesa',t:'¿Se puede firmar promesa antes del resultado del DS1?',d:'Consultar al Serviu.',r:'A'},
-    {g:'2027 – 2028',id:'postular',t:'Postular al 2º llamado del DS1 Tramo 4.000',d:'En minvu.gob.cl con ClaveÚnica o en el Serviu.',r:'A'},
-    {g:'2027 – 2028',id:'promesa',t:'Firmar la promesa antes del 30-11-2027',d:'Para que aplique la exención de IVA.'},
-    {g:'2027 – 2028',id:'escritura',t:'Escriturar con FOGAES antes del 31-05-2028',d:'Vigencia de FOGAES y subsidio a la tasa.'}
+    {g:'Diciembre 2026',id:'rsh',t:'Inscribirte o revisar tu tramo en el Registro Social de Hogares',d:'No hay antigüedad mínima conocida, pero la validación puede tardar semanas: hazlo ya. En el Tramo 3 basta estar inscrito (sobre el 90% hay tope de ingresos); el Tramo 4.000 por confirmar. <a href="https://www.registrosocial.gob.cl" target="_blank" rel="noopener">registrosocial.gob.cl</a>'},
+    {g:'Diciembre 2026',id:'minvuAlo',t:'Llamar a MINVU ALÓ (600 901 11 11)',d:'Preguntar: ¿hay antigüedad mínima en el Registro Social de Hogares para el Tramo 4.000? ¿El Tramo 4.000 seguirá en 2027?',r:'A'},
+    {g:'Diciembre 2026',id:'preeval',t:'Pedir la pre-evaluación del crédito hipotecario',d:'Para saber cuánto te prestan de verdad (con ~$2M podría acercarse a 3.000 UF). Preguntar también si un crédito de consumo chico en mayo afecta la evaluación.'},
+    {g:'Diciembre 2026',id:'cotizar',t:'Cotizar deptos en stock en Ñuñoa y Providencia',d:'En primera venta con IVA exento (recepción municipal anterior al 17-10-2026). Sin firmar nada.'},
+    {g:'Enero 2027',id:'cav',t:'Depositar bono + finiquito (~$750.000) en la Cuenta Ahorro Vivienda (BancoEstado)',d:'No en una cuenta normal: esa plata sirve a la vez de pie y de ahorro para el DS1. La cuenta cumple 12 meses el 25-01-2027.'},
+    {g:'Febrero – abril 2027',id:'cavMes',t:'Cada sueldo: depositar el ahorro del mes en la Cuenta Ahorro Vivienda',d:'Feb ~$1,74M · mar ~$1,73M · abr ~$1,67M (con los viajes a Santiago tuyo y de B).'},
+    {g:'Febrero – abril 2027',id:'cLlamado',t:'Confirmar calendario del 1er llamado DS1 2027 y que incluya el Tramo 4.000',d:'Supuesto como en 2026: ahorro hasta el 29-05 a las 14:00, postulación 16–30 jun, resultados 30-09. Hay una tarea programada que lo revisa cada lunes. Sin Tramo 4.000 en el 1er llamado, no pedir el crédito.',r:'A'},
+    {g:'Febrero – abril 2027',id:'cServiu',t:'Consultas al Serviu',d:'¿Se acepta ahorro que viene de un crédito? ¿Se puede combinar la exención de IVA con el DS1? ¿Se puede firmar promesa antes del resultado?',r:'A'},
+    {g:'Mayo 2027',id:'cCredito',t:'Pedir el crédito de consumo (~$850.000) a mediados de mayo',d:'En Santander o BancoEstado, en 1 cuota si se puede (no avance de tarjeta). El monto exacto: 200 UF menos lo que tengas en la cuenta.',r:'A'},
+    {g:'Mayo 2027',id:'depCierre',t:'Depositar crédito + ahorro de mayo al menos 2 días hábiles antes del cierre',d:'Revisar que el saldo disponible sea ≥ 200 UF (~$8,4M). Depósitos después de las 14:00 del último día o con cheque no cuentan.',r:'A'},
+    {g:'Junio 2027',id:'postular',t:'Postular al 1er llamado del DS1 Tramo 4.000',d:'En minvu.gob.cl con ClaveÚnica o en el Serviu.',r:'A'},
+    {g:'Junio 2027',id:'pagarCred',t:'Pagar el crédito con el sueldo de fin de junio',d:'Sin sacar plata de la Cuenta Ahorro Vivienda hasta el resultado (~30-09).',r:'A'},
+    {g:'Julio – septiembre 2027',id:'elegir',t:'Elegir el depto y pedir la aprobación formal del hipotecario',d:'Visitar los deptos cotizados y dejar lista la documentación para firmar apenas salga el resultado.'},
+    {g:'Octubre – noviembre 2027',id:'promesa',t:'Firmar la promesa antes del 30-11-2027',d:'Para que aplique la exención de IVA.'},
+    {g:'2028',id:'escritura',t:'Escriturar con FOGAES antes del 31-05-2028',d:'Vigencia de FOGAES y subsidio a la tasa.'}
   ],
   fuentes:[['La Tribuna · Requisitos DS1','https://www.latribuna.cl/economia/2026/10/22/subsidio-ds1-revisa-los-requisitos-para-comprar-viviendas-de-hasta-4000-uf.html'],
     ['Sabes.cl · Postulación DS1','https://sabes.cl/2026/10/22/anuncian-fecha-de-postulacion-al-nuevo-tramo-del-ds1-quienes-pueden-acceder-al-subsidio-y-como-hacerlo'],
