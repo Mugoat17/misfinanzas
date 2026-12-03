@@ -15,7 +15,7 @@
 <script>
 /* Mis Finanzas en GitHub Pages: reemplaza google.script.run por llamadas a la API de Apps Script */
 window.MF_API = "https://script.google.com/macros/s/AKfycbzOKINMfOnmsswO-fRz6DSMw8KZnthPzPzbpmkLAP1lsN0MbICcsejursnOXVp3t6NZ/exec";
-window.MF_VERSION = "2026.11.29-1130";
+window.MF_VERSION = "2026.12.03-1330";
 (function(){
   if (window.google && google.script) return;
   try { if (/[?&]nuevaclave/.test(location.search)) { localStorage.removeItem('mfToken'); history.replaceState(null, '', location.pathname); } } catch(e) {}   // ?nuevaclave → vuelve a pedir la clave
@@ -1710,28 +1710,31 @@ function aporteNecesario(v,obj,r,n){ if(n<=0) return Math.max(0,obj-v); const i=
 /* Ruta para comprar el primer depto (documento del 29-10-2026). Se alimenta de la carpeta de ahorro "Departamento".
    Las tareas marcadas se guardan junto al diseño (DIS._depa) y en el teléfono. */
 const DEPA={
-  carpeta:'Departamento', pie:8000000, total:18000000,
-  /* plan del 15-11-2026: nov–ene todo va al viaje; desde el sueldo de fin de febrero ~$1,88M al mes (sin contar el colchón del viaje) */
-  plan:[['2026-11',0],['2026-12',0],['2027-01',0],['2027-02',1736000],['2027-03',3584000],['2027-04',5372000],['2027-05',7160000],
-        ['2027-06',9038000],['2027-07',10916000],['2027-08',12794000],['2027-09',14672000],['2027-10',16550000],['2027-11',18428000]],   // mar–may: viajes a Santiago
+  carpeta:'Departamento', pie:8400000, total:18000000,
+  /* plan del 03-12-2026 (hipótesis): enero bono de seguridad ~$300.000 + finiquito de vacaciones ~$580.000 − últimos dólares ~$130.000 = +$750.000;
+     desde febrero ~$1,88M al mes; mar–may un viaje de B a Santiago (−$115.000 c/u) además de los tuyos;
+     fin de mayo crédito de consumo ~$850.000 para llegar a 200 UF en el cierre de ahorro del 1er llamado DS1; se paga con el sueldo de junio */
+  plan:[['2026-11',0],['2026-12',0],['2027-01',750000],['2027-02',2486000],['2027-03',4219000],['2027-04',5892000],['2027-05',8415000],
+        ['2027-06',9423000],['2027-07',11301000],['2027-08',13179000],['2027-09',15057000],['2027-10',16935000],['2027-11',18813000]],
   rutas:{
     A:{sub:'Calificas dentro del 90% del Registro Social de Hogares: postulas al DS1 Tramo 4.000 (hasta 400 UF de subsidio).',hitos:[
       {iso:'2026-11-30',cuando:'Nov 2026',ic:'📝',tit:'Paso 0: dejar todo listo',txt:'Registro Social de Hogares, ahorro en la Cuenta Ahorro Vivienda y pre-evaluación del crédito.'},
       {iso:'2026-12-01',cuando:'Dic 2026',ic:'🧾',tit:'Empieza la exención de IVA',txt:'Cotizar deptos en stock (con recepción final) en Ñuñoa y Providencia, sin firmar nada.'},
       {iso:'2027-01-25',cuando:'25 ene 2027',ic:'🏦',tit:'La Cuenta Ahorro Vivienda cumple 12 meses',txt:'Abierta el 25-01-2026 en BancoEstado.'},
-      {iso:'2027-02-27',cuando:'Feb 2027',ic:'🛳️',tit:'Vuelves del viaje: el ahorro vuelve al Depa',txt:'Nov–ene todo va al viaje. Desde el sueldo de fin de febrero, ~$1,8–1,9M al mes (marzo a mayo con un viaje a Santiago cada mes).'},
-      {iso:'2027-04-30',cuando:'30 abr 2027 (supuesto)',ic:'📮',tit:'Corte del 1er llamado DS1',txt:'Llevarías ~$5,4M: no alcanzas los 200 UF. Postulación ~19–30 may.'},
-      {iso:'2027-06-30',cuando:'Jun 2027',ic:'🔑',tit:'Pie listo (~$9,0M, más de 200 UF)',txt:'El ahorro mínimo del DS1 está completo.',pie:true},
-      {iso:'2027-10-29',cuando:'29 oct 2027 (supuesto)',ic:'📮',tit:'Corte del 2º llamado DS1 Tramo 4.000',txt:'Llegas con ~$16,6M en la Cuenta Ahorro Vivienda. Postulación ~18–28 nov.',critico:true},
-      {iso:'2027-11-30',cuando:'Nov 2027',ic:'🛋️',tit:'~$18,4M: plata para amoblar',txt:'O para gastos de escritura.',fin:true},
+      {iso:'2027-01-29',cuando:'Ene 2027 (hipótesis)',ic:'🎁',tit:'Bono de seguridad + finiquito de vacaciones',txt:'~$300.000 + ~$580.000, menos ~$130.000 de los últimos dólares: ~$750.000 a la Cuenta Ahorro Vivienda.'},
+      {iso:'2027-02-27',cuando:'Feb 2027',ic:'🛳️',tit:'Vuelves del viaje: el ahorro vuelve al Depa',txt:'Desde el sueldo de fin de febrero, ~$1,7–1,9M al mes (marzo a mayo con viajes a Santiago, también uno de B cada mes).'},
+      {iso:'2027-05-31',cuando:'~29–31 may 2027 (supuesto como 2026)',ic:'💳',tit:'Cierre de ahorro del 1er llamado DS1',txt:'Llevas ~$7,6M; con un crédito de consumo de ~$850.000 llegas a 200 UF (~$8,4M). La plata queda en la cuenta hasta el resultado; el crédito se paga con el sueldo de junio.',pie:true,critico:true},
+      {iso:'2027-06-30',cuando:'~16–30 jun 2027 (supuesto)',ic:'📮',tit:'Postular al 1er llamado DS1 Tramo 4.000',txt:'En minvu.gob.cl con ClaveÚnica. Pagar el crédito con el sueldo de fin de junio.'},
+      {iso:'2027-09-30',cuando:'~30 sep 2027 (supuesto)',ic:'📬',tit:'Resultados del 1er llamado',txt:'Antes del 30-11: alcanzas a firmar la promesa con exención de IVA.',critico:true},
+      {iso:'2027-11-30',cuando:'Nov 2027',ic:'🛋️',tit:'~$18,8M: plata para amoblar',txt:'O para gastos de escritura.',fin:true},
       {iso:'2027-11-30',cuando:'Hasta 30 nov 2027',ic:'✍️',tit:'Firmar la promesa',txt:'Último día para que la promesa cuente para la exención de IVA.',critico:true},
       {iso:'2028-05-31',cuando:'Hasta 31 may 2028',ic:'🏠',tit:'Escriturar con FOGAES',txt:'FOGAES y el subsidio a la tasa rigen hasta esa fecha.',critico:true}]},
     B:{sub:'Quedas sobre el 90% del Registro Social de Hogares: compras sin DS1, con FOGAES + subsidio a la tasa.',hitos:[
       {iso:'2026-11-30',cuando:'Nov 2026',ic:'📝',tit:'Paso 0: dejar todo listo',txt:'Registro Social de Hogares, ahorro en la Cuenta Ahorro Vivienda y pre-evaluación del crédito.'},
       {iso:'2026-12-01',cuando:'Dic 2026',ic:'🧾',tit:'Empieza la exención de IVA',txt:'Cotizar deptos en stock con IVA exento, sin firmar nada.'},
-      {iso:'2027-02-27',cuando:'Feb 2027',ic:'🛳️',tit:'Vuelves del viaje: el ahorro vuelve al Depa',txt:'Desde el sueldo de fin de febrero, ~$1,8–1,9M al mes (marzo a mayo con viajes a Santiago).'},
+      {iso:'2027-02-27',cuando:'Feb 2027',ic:'🛳️',tit:'Vuelves del viaje: el ahorro vuelve al Depa',txt:'Desde el sueldo de fin de febrero, ~$1,7–1,9M al mes (marzo a mayo con viajes a Santiago, también uno de B cada mes).'},
       {iso:'2027-06-30',cuando:'Desde jun 2027',ic:'🔑',tit:'Pie listo: comprar con FOGAES + subsidio a la tasa',txt:'Para subir el pie, suma parte de la plata de amoblar.',pie:true},
-      {iso:'2027-11-30',cuando:'Nov 2027',ic:'🛋️',tit:'~$18,4M ahorrados',txt:'Lo que no vaya al pie queda para amoblar.',fin:true},
+      {iso:'2027-11-30',cuando:'Nov 2027',ic:'🛋️',tit:'~$18,8M ahorrados',txt:'Lo que no vaya al pie queda para amoblar.',fin:true},
       {iso:'2027-11-30',cuando:'Hasta 30 nov 2027',ic:'✍️',tit:'Firmar la promesa',txt:'Elige un depto en stock con IVA exento.',critico:true},
       {iso:'2028-05-31',cuando:'Hasta 31 may 2028',ic:'🏠',tit:'Escriturar con FOGAES',txt:'Vigencia de FOGAES y subsidio a la tasa.',critico:true}]}
   },
@@ -1740,7 +1743,8 @@ const DEPA={
     {g:'Paso 0 · noviembre 2026',id:'cav',t:'Depositar el ahorro mensual en la Cuenta Ahorro Vivienda (BancoEstado)',d:'No en una cuenta normal: esas lucas sirven a la vez de pie y de ahorro para el DS1.'},
     {g:'Paso 0 · noviembre 2026',id:'preeval',t:'Pedir la pre-evaluación del crédito hipotecario',d:'Para saber cuánto te prestan de verdad (con ~$2M podría acercarse a 3.000 UF).'},
     {g:'Desde diciembre 2026',id:'cotizar',t:'Cotizar deptos en stock en Ñuñoa y Providencia',d:'Con recepción municipal anterior al 17-10-2026 y en primera venta (IVA exento). Sin firmar nada.'},
-    {g:'Por confirmar',id:'cLlamado',t:'Fecha y condiciones del 2º llamado DS1 2027',d:'Supuesto como en 2025: corte el último día hábil de octubre y postulación a fines de noviembre. Confirmar y revisar si piden 12 meses de antigüedad (tu cuenta los cumple el 25-01-2027).',r:'A'},
+    {g:'Por confirmar',id:'cLlamado',t:'Fecha y condiciones del 1er llamado DS1 2027',d:'Supuesto como en 2026: ahorro depositado hasta el 29-05, postulación 16–30 jun, resultados 30-09. Confirmar cuando el Minvu publique el calendario 2027, y en el Serviu que se acepte ahorro que viene de un crédito. Tu cuenta cumple 12 meses el 25-01-2027.',r:'A'},
+    {g:'Por confirmar',id:'cCredito',t:'Crédito de consumo ~$850.000 para el cierre de mayo',d:'Cotizar en Santander o BancoEstado (no avance de tarjeta). Preguntar al ejecutivo si afecta la pre-evaluación del hipotecario. Pedirlo a mediados de mayo y pagarlo con el sueldo de junio.',r:'A'},
     {g:'Por confirmar',id:'cIva',t:'¿Se puede combinar la exención de IVA con el DS1?',d:'Consultar al vendedor y al Serviu.',r:'A'},
     {g:'Por confirmar',id:'cPromesa',t:'¿Se puede firmar promesa antes del resultado del DS1?',d:'Consultar al Serviu.',r:'A'},
     {g:'2027 – 2028',id:'postular',t:'Postular al 2º llamado del DS1 Tramo 4.000',d:'En minvu.gob.cl con ClaveÚnica o en el Serviu.',r:'A'},
@@ -1867,7 +1871,7 @@ function rDepa(){
     options:{maintainAspectRatio:false,plugins:{legend:{position:'bottom',labels:{boxWidth:10,boxHeight:10}},
       tooltip:{filter:i=>i.raw!=null,callbacks:{label:i=>' '+i.dataset.label+': '+CLP(i.raw)}}},
       scales:{y:{beginAtZero:true,ticks:{callback:v=>corto$(v)},grid:{color:css('--line')}},x:{grid:{display:false}}}}});
-  $('dpPlanSub').textContent='Plan con el viaje: nov–ene todo al viaje, desde febrero ~$1,88M al mes · pie '+CLP(DEPA.pie)+' y luego '+CLP(DEPA.total-DEPA.pie)+' para amoblar.';
+  $('dpPlanSub').textContent='Hipótesis: enero bono + finiquito (~$750.000), desde febrero ~$1,7–1,9M al mes, crédito ~$850.000 en mayo para el 1er llamado DS1 · pie (200 UF) '+CLP(DEPA.pie)+' y luego '+CLP(DEPA.total-DEPA.pie)+' para amoblar.';
 
   /* ---- por qué el DS1 ---- */
   $('dpDs1').innerHTML=`<div class="fact-sub" style="margin:-4px 0 10px">Pie sobre un depto de 4.000 UF</div><div class="dp-comp">
