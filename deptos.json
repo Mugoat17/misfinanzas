@@ -1,18 +1,107 @@
 {
  "actualizado": "2026-12-14",
- "criterio": "Departamentos nuevos de 1 dormitorio + 1 baño o 2 dormitorios + 1 baño (sin estudios ni home studios) con precio ≤ 3.300 UF, en Ñuñoa, Macul y Providencia, compatibles con DS1 Tramo 4.000 y FOGAES. Precios con ~ son estimados (UF/m² del proyecto × superficie típica): confirmar al cotizar.",
+ "criterio": "Fuente principal: Portal Inmobiliario y TOCTOC (más Enlace Inmobiliario y el grupo de WhatsApp). Departamentos nuevos de 1D+1B o 2D+1B (sin estudios) ≤ 3.300 UF en Ñuñoa, Macul y Providencia, compatibles con DS1 Tramo 4.000 y FOGAES. 'Desde' es la unidad más barata publicada; los precios con ~ son estimados (UF/m² × 35 m² para 1D o 47 m² para 2D): confirmar al cotizar. En Providencia no hay proyectos nuevos bajo 3.600 UF.",
  "opciones": [
   {
    "comuna": "Ñuñoa",
-   "proyecto": "Byte",
-   "inmobiliaria": "Contempla",
-   "desde": 3013,
+   "proyecto": "Edificio Vitro",
+   "inmobiliaria": "Euro",
+   "desde": 2791,
+   "tipos": {
+    "1D1B": {
+     "uf": 2791,
+     "m2": 32,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 4100,
+     "m2": 47,
+     "est": true
+    }
+   },
    "entrega": "Inmediata",
-   "tasa": true,
-   "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/byte/6744/",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/nunoa-metropolitana",
    "agregado": "2026-12-14",
-   "m2": "29–55",
-   "ufm2": 79.3,
+   "fuente": [
+    "Portal",
+    "TOCTOC"
+   ],
+   "m2": "32–50",
+   "ufm2": 87.2,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 4,
+    "metro": 3,
+    "precio": 3.5
+   },
+   "puntaje": 3.65,
+   "nota": "Zañartu 980 · Estadio Nacional"
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Guillermo Mann 1401",
+   "inmobiliaria": "Euro",
+   "desde": 2996,
+   "tipos": {
+    "1D1B": {
+     "uf": 2996,
+     "m2": 31,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 4540,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/nunoa-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal",
+    "TOCTOC"
+   ],
+   "m2": "31–55",
+   "ufm2": 96.6,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 4,
+    "metro": 3,
+    "precio": 2
+   },
+   "puntaje": 3.2,
+   "nota": "Guillermo Mann 1401 · Estadio Nacional · Portal lo muestra entre 2.996 y 3.357 UF según la oferta · TOCTOC: desde 3.561 UF"
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Parque de Araya",
+   "inmobiliaria": "Echeverría Izquierdo",
+   "desde": 3240,
+   "tipos": {
+    "1D1B": {
+     "uf": 3240,
+     "m2": 35,
+     "est": true
+    },
+    "2D1B": {
+     "uf": 4350,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/nunoa-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal",
+    "TOCTOC",
+    "Enlace"
+   ],
+   "m2": "28–58",
+   "ufm2": 92.5,
    "pts": {
     "plusvalia": 4,
     "vida": 4,
@@ -20,34 +109,137 @@
     "precio": 2.5
    },
    "puntaje": 3.35,
-   "nota": "Bajo el máximo solo hay 1D (estimado ~38 m²); la unidad más barata es un estudio de 29 m² (no considerado) · metro por confirmar",
-   "tipos": {
-    "1D1B": {
-     "uf": 3013,
-     "m2": 38,
-     "est": true
-    },
-    "2D1B": {
-     "uf": 3965,
-     "m2": 50,
-     "est": true
-    }
-   },
-   "fuente": [
-    "Búsqueda"
-   ]
+   "nota": "Rodrigo de Araya 1600 · Estadio Nacional · TOCTOC: desde 2.469 UF"
   },
   {
    "comuna": "Ñuñoa",
-   "proyecto": "Edificio Zañartu 1179",
-   "inmobiliaria": "Moller",
-   "desde": 3108,
+   "proyecto": "Vicuña Mackenna 1432",
+   "inmobiliaria": "Euro",
+   "desde": 3250,
+   "tipos": {
+    "1D1B": {
+     "uf": 3250,
+     "m2": 35,
+     "est": true
+    },
+    "2D1B": {
+     "uf": 4370,
+     "m2": 47,
+     "est": true
+    }
+   },
    "entrega": "Inmediata",
-   "tasa": true,
-   "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/edificio-zanartu-1179/9339/",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/nunoa-metropolitana",
    "agregado": "2026-12-14",
-   "m2": "30–58",
-   "ufm2": 81.8,
+   "fuente": [
+    "Portal",
+    "TOCTOC"
+   ],
+   "m2": "29–54",
+   "ufm2": 92.9,
+   "pts": {
+    "plusvalia": 5,
+    "vida": 3,
+    "metro": 4,
+    "precio": 2.5
+   },
+   "puntaje": 3.65,
+   "nota": "Av. Vicuña Mackenna 1432 · Metro Ñuble · Precio varía entre portales (2.695–3.605 UF): confirmar · TOCTOC: desde 3.381 UF"
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Socovesa Marathon",
+   "inmobiliaria": "Socovesa",
+   "desde": 2850,
+   "tipos": {
+    "1D1B": {
+     "uf": 2850,
+     "m2": 35,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 3830,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Futura",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/nunoa-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal",
+    "Enlace"
+   ],
+   "m2": "35–74",
+   "ufm2": 81.4,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 4,
+    "metro": 3,
+    "precio": 3.5
+   },
+   "puntaje": 3.65,
+   "nota": "Av. Marathón 1943 · Estadio Nacional · Venta en blanco"
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Almagro Plus",
+   "inmobiliaria": "Almagro",
+   "desde": 3290,
+   "tipos": {
+    "1D1B": {
+     "uf": 3290,
+     "m2": 35,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 4420,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Futura",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/nunoa-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal",
+    "TOCTOC"
+   ],
+   "m2": "35–91",
+   "ufm2": 94.0,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 4,
+    "metro": 3,
+    "precio": 1.5
+   },
+   "puntaje": 3.05,
+   "nota": "José Pedro Alessandri 1427 · Estadio Nacional · Venta en blanco · TOCTOC: desde 3.401 UF"
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Edificio Vintage",
+   "inmobiliaria": "",
+   "desde": 2816,
+   "tipos": {
+    "1D1B": {
+     "uf": 2816,
+     "m2": 31,
+     "est": false
+    }
+   },
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/nunoa-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal"
+   ],
+   "m2": "31–36",
+   "ufm2": 90.8,
    "pts": {
     "plusvalia": 4,
     "vida": 4,
@@ -55,140 +247,249 @@
     "precio": 3
    },
    "puntaje": 3.5,
-   "nota": "Barrio Zañartu (consolidado) · inmediata · el 1D sale ~3.100 UF (estimado; la de 30 m² es estudio)",
-   "tipos": {
-    "1D1B": {
-     "uf": 3108,
-     "m2": 38,
-     "est": true
-    },
-    "2D1B": {
-     "uf": 4090,
-     "m2": 50,
-     "est": true
-    }
-   },
-   "fuente": [
-    "Búsqueda",
-    "WhatsApp"
-   ]
+   "nota": "Nelson 1825 (entre Zañartu y Los Alerces) · Estadio Nacional · Solo 1D, quedan 2 unidades"
   },
   {
    "comuna": "Ñuñoa",
-   "proyecto": "Parque Araya",
-   "inmobiliaria": "Echeverría Izquierdo",
-   "desde": 2934,
-   "entrega": "Futura",
-   "tasa": true,
-   "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/parque-araya/6507/",
-   "agregado": "2026-12-14",
-   "m2": "32–63",
-   "ufm2": 77.2,
-   "pts": {
-    "plusvalia": 4,
-    "vida": 4,
-    "metro": 4,
-    "precio": 2.5
-   },
-   "puntaje": 3.55,
-   "nota": "Constructora de buena calidad · eje Rodrigo de Araya (L5) · entrega futura: sin IVA exento",
+   "proyecto": "Guillermo Mann 1305",
+   "inmobiliaria": "Pilares (Socovesa)",
+   "desde": 3190,
    "tipos": {
     "1D1B": {
-     "uf": 2934,
-     "m2": 38,
-     "est": true
+     "uf": 3190,
+     "m2": 34,
+     "est": false
     },
     "2D1B": {
-     "uf": 3860,
-     "m2": 50,
+     "uf": 4410,
+     "m2": 47,
      "est": true
     }
    },
+   "entrega": "Inmediata",
+   "tasa": true,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/nunoa-metropolitana",
+   "agregado": "2026-12-14",
    "fuente": [
-    "Búsqueda"
-   ]
+    "Portal",
+    "Enlace"
+   ],
+   "m2": "34–58",
+   "ufm2": 93.8,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 4,
+    "metro": 3,
+    "precio": 3
+   },
+   "puntaje": 3.5,
+   "nota": "Guillermo Mann 1305 · Estadio Nacional"
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Edificio Ñuñoa Zañartu",
+   "inmobiliaria": "",
+   "desde": 3026,
+   "tipos": {
+    "1D1B": {
+     "uf": 3026,
+     "m2": 31,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 4590,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/nunoa-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal",
+    "TOCTOC"
+   ],
+   "m2": "31–51",
+   "ufm2": 97.6,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 4,
+    "metro": 3,
+    "precio": 2
+   },
+   "puntaje": 3.2,
+   "nota": "Zañartu 1680 · Estadio Nacional"
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Ñuñoa View",
+   "inmobiliaria": "Metra",
+   "desde": 2900,
+   "tipos": {
+    "1D1B": {
+     "uf": 2900,
+     "m2": 34,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 4010,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/nunoa-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal",
+    "Enlace"
+   ],
+   "m2": "34–48",
+   "ufm2": 85.3,
+   "pts": {
+    "plusvalia": 5,
+    "vida": 4,
+    "metro": 4,
+    "precio": 3.5
+   },
+   "puntaje": 4.15,
+   "nota": "San Eugenio 510 · Metro Ñuble"
   },
   {
    "comuna": "Ñuñoa",
    "proyecto": "Parque Meneses · Edificio B",
    "inmobiliaria": "Sinergía",
-   "desde": 2653,
-   "entrega": "Inmediata",
+   "desde": 2910,
+   "tipos": {
+    "1D1B": {
+     "uf": 2910,
+     "m2": 36,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 3800,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Futura",
    "tasa": false,
-   "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/parque-meneses-edificio-b/5006/",
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/nunoa-metropolitana",
    "agregado": "2026-12-14",
-   "m2": "39–55",
-   "ufm2": 68.0,
+   "fuente": [
+    "Portal",
+    "Enlace"
+   ],
+   "m2": "36–52",
+   "ufm2": 80.8,
    "pts": {
     "plusvalia": 4,
     "vida": 4,
     "metro": 3,
-    "precio": 4
+    "precio": 3.5
    },
-   "puntaje": 3.8,
-   "nota": "Muy buen UF/m² en Ñuñoa · inmediata · sin subsidio a la tasa · metro por confirmar",
-   "tipos": {
-    "1D1B": {
-     "uf": 2653,
-     "m2": 38.6,
-     "est": false
-    },
-    "2D1B": {
-     "uf": 3400,
-     "m2": 50,
-     "est": true
-    }
-   },
-   "fuente": [
-    "Búsqueda"
-   ]
+   "puntaje": 3.65,
+   "nota": "Francisco Meneses 1580 · Estadio Nacional · Venta en blanco"
   },
   {
    "comuna": "Ñuñoa",
-   "proyecto": "Marathon",
-   "inmobiliaria": "Socovesa",
-   "desde": 2850,
+   "proyecto": "Metropolitan Park Ñuñoa (VM 1500)",
+   "inmobiliaria": "Imagina",
+   "desde": 3380,
+   "tipos": {
+    "1D1B": {
+     "uf": 3380,
+     "m2": 35,
+     "est": true
+    },
+    "2D1B": {
+     "uf": 4540,
+     "m2": 47,
+     "est": true
+    }
+   },
    "entrega": "Futura",
-   "tasa": true,
-   "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/marathon/9637/",
+   "tasa": false,
+   "url": "https://www.imagina.cl/departamentos-en-venta/nunoa/vm-1500/",
    "agregado": "2026-12-14",
-   "m2": "40–80",
-   "ufm2": 71.2,
+   "fuente": [
+    "Portal",
+    "WhatsApp"
+   ],
+   "m2": "34–55",
+   "ufm2": 96.7,
+   "pts": {
+    "plusvalia": 5,
+    "vida": 3,
+    "metro": 4,
+    "precio": 1.5
+   },
+   "puntaje": 3.35,
+   "nota": "Av. Vicuña Mackenna 1500 · Metro Ñuble e Irarrázaval · Venta en verde · parque interior"
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Ñuñoa One",
+   "inmobiliaria": "",
+   "desde": 3181,
+   "tipos": {
+    "1D1B": {
+     "uf": 3181,
+     "m2": 33,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 4530,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Futura",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/nunoa-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal"
+   ],
+   "m2": "33–55",
+   "ufm2": 96.4,
    "pts": {
     "plusvalia": 4,
     "vida": 4,
-    "metro": 4,
-    "precio": 2.5
+    "metro": 3,
+    "precio": 1.5
    },
-   "puntaje": 3.55,
-   "nota": "Socovesa (buena calidad) cerca del Estadio Nacional · entrega futura: sin exención de IVA",
-   "tipos": {
-    "1D1B": {
-     "uf": 2850,
-     "m2": 40.0,
-     "est": false
-    },
-    "2D1B": {
-     "uf": 3560,
-     "m2": 50,
-     "est": true
-    }
-   },
-   "fuente": [
-    "Búsqueda"
-   ]
+   "puntaje": 3.05,
+   "nota": "Castillo Urizar 1987 · Estadio Nacional · Venta en blanco"
   },
   {
    "comuna": "Ñuñoa",
-   "proyecto": "Edificio Zañartu Plaza",
-   "inmobiliaria": "Absal",
-   "desde": 2886,
+   "proyecto": "Residential Park Ñuñoa",
+   "inmobiliaria": "",
+   "desde": 3179,
+   "tipos": {
+    "1D1B": {
+     "uf": 3179,
+     "m2": 35,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 4270,
+     "m2": 47,
+     "est": true
+    }
+   },
    "entrega": "Futura",
-   "tasa": true,
-   "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/edificio-zanartu-plaza/9194/",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/nunoa-metropolitana",
    "agregado": "2026-12-14",
-   "m2": "37–61",
-   "ufm2": 78.0,
+   "fuente": [
+    "Portal"
+   ],
+   "m2": "35–88",
+   "ufm2": 90.8,
    "pts": {
     "plusvalia": 4,
     "vida": 4,
@@ -196,11 +497,125 @@
     "precio": 2.5
    },
    "puntaje": 3.35,
-   "nota": "Barrio Zañartu · entrega futura: sin IVA exento",
+   "nota": "Av. Marathon 2040 · Estadio Nacional · Venta en verde"
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Edificio Faustino",
+   "inmobiliaria": "",
+   "desde": 3180,
+   "tipos": {
+    "1D1B": {
+     "uf": 3180,
+     "m2": 35,
+     "est": true
+    },
+    "2D1B": {
+     "uf": 4260,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/nunoa-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal",
+    "TOCTOC"
+   ],
+   "m2": "27–50",
+   "ufm2": 90.7,
+   "pts": {
+    "plusvalia": 5,
+    "vida": 4,
+    "metro": 4,
+    "precio": 2.5
+   },
+   "puntaje": 3.85,
+   "nota": "Domingo Faustino Sarmiento 55 · Metro Monseñor Eyzaguirre · TOCTOC lo publica desde 3.500 UF: confirmar · TOCTOC: desde 3.500 UF"
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Edificio Atelier Ñuñoa",
+   "inmobiliaria": "",
+   "desde": 3296,
+   "tipos": {
+    "1D1B": {
+     "uf": 3296,
+     "m2": 34,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 4560,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Futura",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/nunoa-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal",
+    "TOCTOC"
+   ],
+   "m2": "34–54",
+   "ufm2": 96.9,
+   "pts": {
+    "plusvalia": 5,
+    "vida": 3,
+    "metro": 4,
+    "precio": 1.5
+   },
+   "puntaje": 3.35,
+   "nota": "Av. Irarrázaval 1115 · Metro Monseñor Eyzaguirre · Venta en blanco · Portal 3.372 UF"
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Ñuñoa 2024 (Rodrigo de Araya)",
+   "inmobiliaria": "FDI",
+   "desde": 2866,
+   "tipos": {
+    "1D1B": {
+     "uf": 2866,
+     "m2": 34,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 3960,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://nunoa2024.cl/",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal",
+    "WhatsApp"
+   ],
+   "m2": "34–59",
+   "ufm2": 84.3,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 4,
+    "metro": 3,
+    "precio": 3.5
+   },
+   "puntaje": 3.65,
+   "nota": "Francisco de Paula 2024 · Estadio Nacional · Pronta entrega · los 2D son de 2 baños"
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Edificio Zañartu Plaza",
+   "inmobiliaria": "Absal",
+   "desde": 2886,
    "tipos": {
     "1D1B": {
      "uf": 2886,
-     "m2": 37.3,
+     "m2": 37,
      "est": false
     },
     "2D1B": {
@@ -209,192 +624,550 @@
      "est": true
     }
    },
+   "entrega": "Futura",
+   "tasa": true,
+   "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/edificio-zanartu-plaza/9194/",
+   "agregado": "2026-12-14",
    "fuente": [
-    "Búsqueda",
+    "Enlace",
     "WhatsApp"
-   ]
-  },
-  {
-   "comuna": "Ñuñoa",
-   "proyecto": "Guillermo Mann 1305",
-   "inmobiliaria": "Pilares",
-   "desde": 2990,
-   "entrega": "Inmediata",
-   "tasa": true,
-   "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/guillermo-mann-1305/7851/",
-   "agregado": "2026-12-14",
-   "m2": "41–79",
-   "ufm2": 72.9,
-   "pts": {
-    "plusvalia": 4,
-    "vida": 4,
-    "metro": 4,
-    "precio": 4
-   },
-   "puntaje": 4.0,
-   "nota": "Sector Rodrigo de Araya/Ñuble (L5–L6) · entrega inmediata · buen rango de tamaños para 2 dormitorios",
-   "tipos": {
-    "1D1B": {
-     "uf": 2990,
-     "m2": 41.0,
-     "est": false
-    },
-    "2D1B": {
-     "uf": 3645,
-     "m2": 50,
-     "est": true
-    }
-   },
-   "fuente": [
-    "Búsqueda"
-   ]
-  },
-  {
-   "comuna": "Ñuñoa",
-   "proyecto": "Copper",
-   "inmobiliaria": "AVSA",
-   "desde": 3220,
-   "entrega": "Inmediata",
-   "tasa": true,
-   "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/copper/5303/",
-   "agregado": "2026-12-14",
-   "m2": "48–52",
-   "ufm2": 67.1,
+   ],
+   "m2": "37–61",
+   "ufm2": 78.0,
    "pts": {
     "plusvalia": 4,
     "vida": 4,
     "metro": 3,
-    "precio": 5
+    "precio": 3.5
    },
-   "puntaje": 4.1,
-   "nota": "2D 1B dentro del máximo (48 m²) al menor UF/m² de Ñuñoa · entrega inmediata (opción IVA exento) · metro por confirmar",
-   "tipos": {
-    "2D1B": {
-     "uf": 3220,
-     "m2": 48.6,
-     "est": false
-    }
-   },
-   "fuente": [
-    "Búsqueda"
-   ]
+   "puntaje": 3.65,
+   "nota": "Zañartu · Estadio Nacional"
   },
   {
    "comuna": "Macul",
-   "proyecto": "Edificio Quilín Plaza",
-   "inmobiliaria": "Absal",
-   "desde": 2941,
-   "entrega": "Futura",
-   "tasa": true,
-   "url": "https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/edificio-quilin-plaza/9195/",
-   "agregado": "2026-12-14",
-   "m2": "34–60",
-   "ufm2": 77.4,
-   "pts": {
-    "plusvalia": 4,
-    "vida": 3,
-    "metro": 5,
-    "precio": 2.5
-   },
-   "puntaje": 3.55,
-   "nota": "Junto a metro Quilín (L4) y la futura Línea 8 · 1D ~2.940 UF (estimado) · entrega futura: sin IVA exento",
+   "proyecto": "Edificio Aysén 115",
+   "inmobiliaria": "Proyección",
+   "desde": 2711,
    "tipos": {
     "1D1B": {
-     "uf": 2941,
-     "m2": 38,
-     "est": true
+     "uf": 2711,
+     "m2": 34,
+     "est": false
     },
     "2D1B": {
-     "uf": 3870,
-     "m2": 50,
+     "uf": 3750,
+     "m2": 47,
      "est": true
     }
    },
+   "entrega": "Futura",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/macul-metropolitana",
+   "agregado": "2026-12-14",
    "fuente": [
-    "Búsqueda"
-   ]
+    "Portal",
+    "TOCTOC"
+   ],
+   "m2": "34–52",
+   "ufm2": 79.7,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 3,
+    "metro": 4,
+    "precio": 3.5
+   },
+   "puntaje": 3.65,
+   "nota": "Aysén 115 · Metro Carlos Valdovinos · Venta en blanco"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Edificio Terra Nueva",
+   "inmobiliaria": "Terrafirme",
+   "desde": 2840,
+   "tipos": {
+    "1D1B": {
+     "uf": 2840,
+     "m2": 35,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 3810,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/macul-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal",
+    "TOCTOC"
+   ],
+   "m2": "35–70",
+   "ufm2": 81.1,
+   "pts": {
+    "plusvalia": 3,
+    "vida": 3,
+    "metro": 3,
+    "precio": 4
+   },
+   "puntaje": 3.3,
+   "nota": "Monseñor Carlos Casanueva 3130 · Campus San Joaquín · TOCTOC: desde 3.566 UF"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Edificio Vicuña Mackenna 3826",
+   "inmobiliaria": "Terrafirme",
+   "desde": 3130,
+   "tipos": {
+    "1D1B": {
+     "uf": 3130,
+     "m2": 35,
+     "est": true
+    },
+    "2D1B": {
+     "uf": 4200,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/macul-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal",
+    "TOCTOC"
+   ],
+   "m2": "27–67",
+   "ufm2": 89.3,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 2,
+    "metro": 4,
+    "precio": 2.5
+   },
+   "puntaje": 3.15,
+   "nota": "Av. Vicuña Mackenna 3826 · Metro Carlos Valdovinos · Pronta entrega · TOCTOC: desde 2.443 UF"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Edificio Urban Up",
+   "inmobiliaria": "Procasa",
+   "desde": 2700,
+   "tipos": {
+    "1D1B": {
+     "uf": 2700,
+     "m2": 33,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 3194,
+     "m2": 46,
+     "est": false
+    }
+   },
+   "entrega": "Inmediata",
+   "tasa": true,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/macul-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal",
+    "TOCTOC",
+    "Enlace"
+   ],
+   "m2": "33–57",
+   "ufm2": 81.8,
+   "pts": {
+    "plusvalia": 3,
+    "vida": 3,
+    "metro": 3,
+    "precio": 4
+   },
+   "puntaje": 3.3,
+   "nota": "Los Clarines 3050 · Las Dalias · 2D desde 3.194 UF (46–55 m²) en Portal"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Almagro Insigne II",
+   "inmobiliaria": "Almagro",
+   "desde": 3010,
+   "tipos": {
+    "1D1B": {
+     "uf": 3010,
+     "m2": 35,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 4040,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Futura",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/macul-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal",
+    "TOCTOC"
+   ],
+   "m2": "35–87",
+   "ufm2": 86.0,
+   "pts": {
+    "plusvalia": 3,
+    "vida": 3,
+    "metro": 3,
+    "precio": 3.0
+   },
+   "puntaje": 3.0,
+   "nota": "Gregorio de la Fuente 3040 · Las Dalias · Venta en blanco"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Laguna Centro · Torre H",
+   "inmobiliaria": "",
+   "desde": 2803,
+   "tipos": {
+    "1D1B": {
+     "uf": 2803,
+     "m2": 32,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 4120,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/macul-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal",
+    "TOCTOC"
+   ],
+   "m2": "32–60",
+   "ufm2": 87.6,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 3,
+    "metro": 4,
+    "precio": 3.5
+   },
+   "puntaje": 3.65,
+   "nota": "Av. Quilín 139 · Metro Carlos Valdovinos · Portal 2.990 UF"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Boulevard Mackenna",
+   "inmobiliaria": "Valorarte",
+   "desde": 2499,
+   "tipos": {
+    "1D1B": {
+     "uf": 2499,
+     "m2": 32,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 3670,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Futura",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/macul-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal"
+   ],
+   "m2": "32–65",
+   "ufm2": 78.1,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 2,
+    "metro": 4,
+    "precio": 3.5
+   },
+   "puntaje": 3.45,
+   "nota": "Av. Vicuña Mackenna 3451 · Metro Carlos Valdovinos · Venta en blanco"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Concepto New Life Macul",
+   "inmobiliaria": "",
+   "desde": 2890,
+   "tipos": {
+    "1D1B": {
+     "uf": 2890,
+     "m2": 34,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 4000,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/macul-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal"
+   ],
+   "m2": "34–83",
+   "ufm2": 85.0,
+   "pts": {
+    "plusvalia": 3,
+    "vida": 3,
+    "metro": 3,
+    "precio": 3.5
+   },
+   "puntaje": 3.15,
+   "nota": "Exequiel Fernández 3526 · Escuela Agrícola"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Edificio Beat",
+   "inmobiliaria": "Stitchkin",
+   "desde": 2791,
+   "tipos": {
+    "1D1B": {
+     "uf": 2791,
+     "m2": 32,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 4100,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Futura",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/macul-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal"
+   ],
+   "m2": "32–59",
+   "ufm2": 87.2,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 2,
+    "metro": 4,
+    "precio": 3.0
+   },
+   "puntaje": 3.3,
+   "nota": "Av. Macul 5701 · Metro Las Torres · Venta en blanco"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Jardines de Ramón Cruz",
+   "inmobiliaria": "",
+   "desde": 2880,
+   "tipos": {
+    "1D1B": {
+     "uf": 2880,
+     "m2": 44,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 3080,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/macul-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal",
+    "TOCTOC"
+   ],
+   "m2": "44–77",
+   "ufm2": 65.5,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 3,
+    "metro": 4,
+    "precio": 5
+   },
+   "puntaje": 4.1,
+   "nota": "Ramón Cruz 3291 · Metro Quilín · Unidades amplias (desde 44 m²) · TOCTOC: desde 3.412 UF"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Macul View",
+   "inmobiliaria": "",
+   "desde": 2900,
+   "tipos": {
+    "1D1B": {
+     "uf": 2900,
+     "m2": 31,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 4400,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Futura",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/macul-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal"
+   ],
+   "m2": "31–53",
+   "ufm2": 93.5,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 2,
+    "metro": 4,
+    "precio": 2.5
+   },
+   "puntaje": 3.15,
+   "nota": "Av. Vicuña Mackenna 3798 · Metro Carlos Valdovinos · Venta en verde"
   },
   {
    "comuna": "Macul",
    "proyecto": "Urbano Mackenna",
    "inmobiliaria": "Nueva Cordillera",
    "desde": 2940,
-   "entrega": "Futura",
-   "tasa": true,
-   "url": "https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/urbano-mackenna/9067/",
-   "agregado": "2026-12-14",
-   "m2": "41–61",
-   "ufm2": 71.7,
-   "pts": {
-    "plusvalia": 3,
-    "vida": 2,
-    "metro": 4,
-    "precio": 2.5
-   },
-   "puntaje": 2.85,
-   "nota": "Eje Vicuña Mackenna (L5 cerca, pero avenida ruidosa) · entrega futura",
    "tipos": {
     "1D1B": {
      "uf": 2940,
-     "m2": 41.4,
+     "m2": 37,
      "est": false
     },
     "2D1B": {
-     "uf": 3585,
-     "m2": 50,
+     "uf": 3730,
+     "m2": 47,
      "est": true
     }
    },
+   "entrega": "Futura",
+   "tasa": true,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/macul-metropolitana",
+   "agregado": "2026-12-14",
    "fuente": [
-    "Búsqueda"
-   ]
+    "Portal",
+    "Enlace"
+   ],
+   "m2": "37–51",
+   "ufm2": 79.5,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 2,
+    "metro": 4,
+    "precio": 3.5
+   },
+   "puntaje": 3.45,
+   "nota": "Av. Vicuña Mackenna 3150 · Metro Rodrigo de Araya · Venta en verde"
   },
   {
    "comuna": "Macul",
-   "proyecto": "Exequiel",
-   "inmobiliaria": "Paz",
-   "desde": 3033,
-   "entrega": "Inmediata",
-   "tasa": true,
-   "url": "https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/exequiel/8263/",
+   "proyecto": "Macul Urbano",
+   "inmobiliaria": "",
+   "desde": 2750,
+   "tipos": {
+    "1D1B": {
+     "uf": 2750,
+     "m2": 31,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 4170,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Futura",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/macul-metropolitana",
    "agregado": "2026-12-14",
-   "m2": "37–82",
-   "ufm2": 82.0,
+   "fuente": [
+    "Portal"
+   ],
+   "m2": "31–68",
+   "ufm2": 88.7,
    "pts": {
     "plusvalia": 3,
     "vida": 3,
     "metro": 3,
-    "precio": 3
+    "precio": 2.5
    },
-   "puntaje": 3.0,
-   "nota": "Eje Exequiel Fernández · inmediata · UF/m² medio",
-   "tipos": {
-    "1D1B": {
-     "uf": 3033,
-     "m2": 37.2,
-     "est": false
-    },
-    "2D1B": {
-     "uf": 4100,
-     "m2": 50,
-     "est": true
-    }
-   },
-   "fuente": [
-    "Búsqueda"
-   ]
+   "puntaje": 2.85,
+   "nota": "Arturo Gozalvez 3250 · Villa Macul · Venta en blanco"
   },
   {
    "comuna": "Macul",
-   "proyecto": "Edificio Urban Up",
-   "inmobiliaria": "Procasa",
-   "desde": 3194,
+   "proyecto": "Edificio Exequiel Fernández 3430",
+   "inmobiliaria": "",
+   "desde": 2927,
+   "tipos": {
+    "1D1B": {
+     "uf": 2927,
+     "m2": 34,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 4050,
+     "m2": 47,
+     "est": true
+    }
+   },
    "entrega": "Inmediata",
-   "tasa": true,
-   "url": "https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/edificio-urban-up/6279/",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/macul-metropolitana",
    "agregado": "2026-12-14",
-   "m2": "53–61",
-   "ufm2": 60.3,
+   "fuente": [
+    "Portal"
+   ],
+   "m2": "34–73",
+   "ufm2": 86.1,
+   "pts": {
+    "plusvalia": 3,
+    "vida": 3,
+    "metro": 3,
+    "precio": 3.5
+   },
+   "puntaje": 3.15,
+   "nota": "Exequiel Fernández 3430 · Escuela Agrícola"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Edificio Exequiel Fernández 3490",
+   "inmobiliaria": "",
+   "desde": 2441,
+   "tipos": {
+    "1D1B": {
+     "uf": 2441,
+     "m2": 33,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 3480,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/macul-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "TOCTOC"
+   ],
+   "m2": "33–60",
+   "ufm2": 74.0,
    "pts": {
     "plusvalia": 3,
     "vida": 3,
@@ -402,112 +1175,254 @@
     "precio": 5
    },
    "puntaje": 3.6,
-   "nota": "El único con 2D 1B confirmado bajo 3.300 UF (52 m²) y el mejor UF/m² · Macul tiene menos plusvalía que Ñuñoa · metro por confirmar",
+   "nota": "Exequiel Fernández 3490"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Novus G",
+   "inmobiliaria": "Stitchkin",
+   "desde": 2823,
    "tipos": {
-    "2D1B": {
-     "uf": 3194,
-     "m2": 52.6,
+    "1D1B": {
+     "uf": 2823,
+     "m2": 35,
      "est": false
+    },
+    "2D1B": {
+     "uf": 3790,
+     "m2": 47,
+     "est": true
     }
    },
+   "entrega": "Futura",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/macul-metropolitana",
+   "agregado": "2026-12-14",
    "fuente": [
-    "Búsqueda"
-   ]
+    "Portal"
+   ],
+   "m2": "35–56",
+   "ufm2": 80.7,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 2,
+    "metro": 4,
+    "precio": 3.5
+   },
+   "puntaje": 3.45,
+   "nota": "Av. Américo Vespucio 4453 · Metro Las Torres · Venta en blanco"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Macul 3803",
+   "inmobiliaria": "",
+   "desde": 3105,
+   "tipos": {
+    "1D1B": {
+     "uf": 3105,
+     "m2": 32,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 4560,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Futura",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/macul-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal"
+   ],
+   "m2": "32–48",
+   "ufm2": 97.0,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 2,
+    "metro": 3,
+    "precio": 1.5
+   },
+   "puntaje": 2.65,
+   "nota": "Av. Macul 3803 · Escuela Agrícola (futura Línea 8) · Venta en blanco"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Edificio Limit",
+   "inmobiliaria": "",
+   "desde": 3164,
+   "tipos": {
+    "1D1B": {
+     "uf": 3164,
+     "m2": 32,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 4650,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Futura",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/macul-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Portal"
+   ],
+   "m2": "32–59",
+   "ufm2": 98.9,
+   "pts": {
+    "plusvalia": 3,
+    "vida": 3,
+    "metro": 3,
+    "precio": 1.5
+   },
+   "puntaje": 2.55,
+   "nota": "Mayor Abe 3090 · Las Dalias · Venta en blanco"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Icalma Macul 3401",
+   "inmobiliaria": "",
+   "desde": 3191,
+   "tipos": {
+    "1D1B": {
+     "uf": 3191,
+     "m2": 35,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 4290,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://www.portalinmobiliario.com/venta/departamento/proyectos/macul-metropolitana",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "TOCTOC"
+   ],
+   "m2": "35–75",
+   "ufm2": 91.2,
+   "pts": {
+    "plusvalia": 3,
+    "vida": 3,
+    "metro": 3,
+    "precio": 3
+   },
+   "puntaje": 3.0,
+   "nota": "Macul 3401"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Exequiel",
+   "inmobiliaria": "Paz",
+   "desde": 3033,
+   "tipos": {
+    "1D1B": {
+     "uf": 3033,
+     "m2": 35,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 4070,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Inmediata",
+   "tasa": true,
+   "url": "https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/exequiel/8263/",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Enlace",
+    "TOCTOC"
+   ],
+   "m2": "35–74",
+   "ufm2": 86.7,
+   "pts": {
+    "plusvalia": 3,
+    "vida": 3,
+    "metro": 3,
+    "precio": 3.5
+   },
+   "puntaje": 3.15,
+   "nota": "Exequiel Fernández · Escuela Agrícola · TOCTOC: desde 3.076 UF"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Edificio Quilín Plaza",
+   "inmobiliaria": "Absal",
+   "desde": 2710,
+   "tipos": {
+    "1D1B": {
+     "uf": 2710,
+     "m2": 35,
+     "est": true
+    },
+    "2D1B": {
+     "uf": 3640,
+     "m2": 47,
+     "est": true
+    }
+   },
+   "entrega": "Futura",
+   "tasa": true,
+   "url": "https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/edificio-quilin-plaza/9195/",
+   "agregado": "2026-12-14",
+   "fuente": [
+    "Enlace"
+   ],
+   "m2": "34–60",
+   "ufm2": 77.4,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 3,
+    "metro": 4,
+    "precio": 3.5
+   },
+   "puntaje": 3.65,
+   "nota": "Av. Quilín · Metro Quilín"
   },
   {
    "comuna": "Macul",
    "proyecto": "Panorama Cordillera (Vespucio 4641)",
    "inmobiliaria": "Mena y Ovalle",
-   "entrega": "Inmediata",
-   "tasa": false,
-   "url": "https://v4641.cl/",
+   "desde": 2611,
    "tipos": {
     "1D1B": {
      "uf": 2611,
-     "m2": 31.0,
+     "m2": 31,
      "est": false
-    }
-   },
-   "m2": "31–?",
-   "pts": {
-    "plusvalia": 4,
-    "vida": 3,
-    "metro": 5,
-    "precio": 4
-   },
-   "nota": "A 30 m de metro Las Torres (L4) · entrega inmediata · 1D1B desde 2.611 UF (31 m² útiles, chico) · los 2D son de 2 baños · Av. Vespucio (ruido) · Cotizado el 14-12: depto 403-B (1D1B, 31,18 m² + 4,25 m² terraza, piso 4, norte) 2.630 UF + estacionamiento 366 + bodega 105 = 3.101 UF",
-   "desde": 2611,
-   "ufm2": 84.2,
-   "puntaje": 4.0,
-   "agregado": "2026-12-14",
-   "fuente": [
-    "WhatsApp"
-   ]
-  },
-  {
-   "comuna": "Ñuñoa",
-   "proyecto": "Ñuñoa 2024 (Rodrigo de Araya)",
-   "inmobiliaria": "FDI",
-   "entrega": "Futura",
-   "tasa": false,
-   "url": "https://nunoa2024.cl/",
-   "tipos": {
-    "1D1B": {
-     "uf": 2900,
-     "m2": 37.3,
-     "est": true
-    }
-   },
-   "m2": "37–66",
-   "pts": {
-    "plusvalia": 4,
-    "vida": 4,
-    "metro": 4,
-    "precio": 2.5
-   },
-   "nota": "Calle Rodrigo de Araya, cerca del metro · venta en blanco (sin IVA exento) · precio no publicado: 1D1B estimado · los 2D son de 2 baños",
-   "desde": 2900,
-   "ufm2": 77.7,
-   "puntaje": 3.55,
-   "agregado": "2026-12-14",
-   "fuente": [
-    "WhatsApp"
-   ]
-  },
-  {
-   "comuna": "Ñuñoa",
-   "proyecto": "Metropolitan Park Ñuñoa (VM 1500)",
-   "inmobiliaria": "Imagina",
-   "entrega": "Futura",
-   "tasa": false,
-   "url": "https://www.imagina.cl/departamentos-en-venta/nunoa/vm-1500/",
-   "tipos": {
-    "1D1B": {
-     "uf": 3310,
-     "m2": 38,
-     "est": true
     },
     "2D1B": {
-     "uf": 4360,
-     "m2": 50,
+     "uf": 3960,
+     "m2": 47,
      "est": true
     }
    },
-   "m2": "34–56",
-   "pts": {
-    "plusvalia": 4,
-    "vida": 3,
-    "metro": 4,
-    "precio": 2
-   },
-   "nota": "Vicuña Mackenna 1500, cerca de metro Ñuble e Irarrázaval · parque interior · desde 2.992 UF pero es estudio; el 1D quedaría justo en el límite · entrega futura",
-   "desde": 3310,
-   "ufm2": 87.1,
-   "puntaje": 3.2,
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://v4641.cl/",
    "agregado": "2026-12-14",
    "fuente": [
-    "WhatsApp"
-   ]
+    "WhatsApp",
+    "TOCTOC"
+   ],
+   "m2": "31–56",
+   "ufm2": 84.2,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 2,
+    "metro": 5,
+    "precio": 3.5
+   },
+   "puntaje": 3.65,
+   "nota": "Av. Américo Vespucio 4641 · Metro Las Torres (30 m) · Cotizado el 14-12: depto 403-B (1D1B, 31,18 m² + 4,25 m² terraza, piso 4, norte) 2.630 UF + estacionamiento 366 + bodega 105 = 3.101 UF · los 2D son de 2 baños · TOCTOC: desde 2.748 UF"
   },
   {
    "comuna": "La Florida",
@@ -637,28 +1552,28 @@
  ],
  "buscadores": [
   [
-   "Ñuñoa · Enlace Inmobiliario",
-   "https://www.enlaceinmobiliario.cl/metropolitano/listado/region-metropolitana/nunoa/"
+   "Ñuñoa · Portal Inmobiliario",
+   "https://www.portalinmobiliario.com/venta/departamento/proyectos/nunoa-metropolitana"
   ],
   [
-   "Macul · con subsidio (Enlace)",
-   "https://www.enlaceinmobiliario.cl/metropolitano/listado/region-metropolitana/macul/departamento/superficie/precios/dormitorios/subsidio/"
+   "Macul · Portal Inmobiliario",
+   "https://www.portalinmobiliario.com/venta/departamento/proyectos/macul-metropolitana"
   ],
   [
-   "Providencia · subsidio Minvu (Portal Inmobiliario)",
-   "https://www.portalinmobiliario.com/venta/departamento/profesional/providencia-metropolitana/_MINVU*SUBSIDY_8034723"
+   "Providencia · Portal Inmobiliario",
+   "https://www.portalinmobiliario.com/venta/departamento/proyectos/providencia-metropolitana"
+  ],
+  [
+   "Ñuñoa · TOCTOC",
+   "https://www.toctoc.com/venta/departamento/metropolitana/nunoa"
+  ],
+  [
+   "Macul · TOCTOC",
+   "https://www.toctoc.com/venta/departamento/metropolitana/macul"
   ],
   [
    "Proyectos con subsidio · BancoEstado",
    "https://bancoestado.enlaceinmobiliario.cl/listado/region-metropolitana/propiedades/todas/superficie/precios/dormitorios/subsidio"
-  ],
-  [
-   "Ñuñoa · BancoEstado (de WhatsApp)",
-   "https://bancoestado.enlaceinmobiliario.cl/listado/region-metropolitana/nunoa"
-  ],
-  [
-   "Ñuñoa proyectos · Portal Inmobiliario (de WhatsApp)",
-   "https://www.portalinmobiliario.com/venta/departamento/proyectos/nunoa-metropolitana"
   ]
  ],
  "ranking": "Puntaje 1–5: plusvalía 30% · calidad de vida 20% · cercanía a metro 20% · precio/calidad 30% (UF/m², tamaño, y entrega inmediata por la exención de IVA). Evaluación propia con datos públicos; la ubicación exacta y el metro de varios se confirman al cotizar.",
