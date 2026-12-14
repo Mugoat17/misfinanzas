@@ -15,7 +15,7 @@
 <script>
 /* Mis Finanzas en GitHub Pages: reemplaza google.script.run por llamadas a la API de Apps Script */
 window.MF_API = "https://script.google.com/macros/s/AKfycbzOKINMfOnmsswO-fRz6DSMw8KZnthPzPzbpmkLAP1lsN0MbICcsejursnOXVp3t6NZ/exec";
-window.MF_VERSION = "2026.12.14-1850";
+window.MF_VERSION = "2026.12.14-1855";
 (function(){
   if (window.google && google.script) return;
   try { if (/[?&]nuevaclave/.test(location.search)) { localStorage.removeItem('mfToken'); history.replaceState(null, '', location.pathname); } } catch(e) {}   // ?nuevaclave → vuelve a pedir la clave
@@ -48,7 +48,6 @@ window.MF_VERSION = "2026.12.14-1850";
   /* Clave de invitado (solo lectura): la planilla responde lectura:true → se ocultan las opciones de editar */
   function modoInvitado(){
     if (window.MF_LECTURA) return; window.MF_LECTURA = true;
-    try { sessionStorage.setItem('verPesos', '1'); } catch(e) {}   // el invitado ve los montos en pesos (sin pedir la clave de pesos)
     var aplicar = function(){
       document.body.classList.add('lectura');
       if (!document.getElementById('mfInvitado')) { var b = document.createElement('div'); b.id = 'mfInvitado'; b.textContent = '👀 Modo invitado · solo lectura';
@@ -2313,7 +2312,6 @@ function abrirClave(){
   $('clave').hidden=false; setTimeout(()=>$('clIn').focus(),50);
 }
 $('bPriv').onclick=()=>{ if(!PRIV){ PRIV=true; try{sessionStorage.removeItem('verPesos');}catch(e){} pintarPriv(); render(); return; }
-  if(window.MF_LECTURA){ PRIV=false; try{sessionStorage.setItem('verPesos','1');}catch(e){} pintarPriv(); render(); return; }   // invitado: alterna % ↔ pesos sin clave
   abrirClave(); };
 $('clNo').onclick=()=>{$('clave').hidden=true;};
 $('fClave').onsubmit=ev=>{
