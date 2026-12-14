@@ -15,7 +15,7 @@
 <script>
 /* Mis Finanzas en GitHub Pages: reemplaza google.script.run por llamadas a la API de Apps Script */
 window.MF_API = "https://script.google.com/macros/s/AKfycbzOKINMfOnmsswO-fRz6DSMw8KZnthPzPzbpmkLAP1lsN0MbICcsejursnOXVp3t6NZ/exec";
-window.MF_VERSION = "2026.12.14-1910";
+window.MF_VERSION = "2026.12.14-2000";
 (function(){
   if (window.google && google.script) return;
   try { if (/[?&]nuevaclave/.test(location.search)) { localStorage.removeItem('mfToken'); history.replaceState(null, '', location.pathname); } } catch(e) {}   // ?nuevaclave → vuelve a pedir la clave
@@ -1798,9 +1798,11 @@ function rDeptos(){
     const hace=d=>{ const n=diasA(d); return n>=-14; };
     const F=J.financiamiento||{uf_clp:41500,credito_max:.9,ds1_subsidio_uf:400,ds1_ahorro_min_uf:200};
     const uf=n=>'UF '+Math.round(n).toLocaleString('es-CL'), mm=n=>'~$'+(n*F.uf_clp/1e6).toLocaleString('es-CL',{maximumFractionDigits:1})+'M';
+    const FU=J.fuentes_url||{}, NOM={Portal:'Portal Inmobiliario',TOCTOC:'TOCTOC',Enlace:'Enlace Inmobiliario',WhatsApp:'WhatsApp (Proyecto Hogar)',Búsqueda:'Búsqueda web'};
+    const fuentes=o=>(o.fuente||[]).map(f=>{ const u=(FU[f]||{})[o.comuna]||(f==='Enlace'&&/enlace/.test(o.url)?o.url:''); return u?`<a href="${u}" target="_blank" rel="noopener">${esc(NOM[f]||f)}</a>`:`<span>${esc(NOM[f]||f)}</span>`; }).join('<br>')+(J.fuentes_fecha?'<br><span class="fact-sub">revisado '+esc(J.fuentes_fecha)+'</span>':'');
     const fuera=o=>o.desde>3300, L2=L.slice().sort((a,b)=>(fuera(a)-fuera(b))||(b.puntaje||0)-(a.puntaje||0)||a.desde-b.desde);
     const est=n=>'★'.repeat(Math.round(n))+'<span style="opacity:.25">'+'★'.repeat(5-Math.round(n))+'</span>';
-    $('dpOpcT').innerHTML='<tr><th>#</th><th>Proyecto</th><th>Puntaje</th><th>1D 1B</th><th>2D 1B</th><th>Entrega</th><th>Pie con FOGAES (10% de la opción más barata)</th><th>Con DS1 + FOGAES</th><th></th></tr>'+
+    $('dpOpcT').innerHTML='<tr><th>#</th><th>Proyecto</th><th>Puntaje</th><th>1D 1B</th><th>2D 1B</th><th>Entrega</th><th>Pie con FOGAES (10% de la opción más barata)</th><th>Con DS1 + FOGAES</th><th>Fuente</th><th></th></tr>'+
       L2.map((o,i)=>{ const pie=o.desde*(1-F.credito_max), cred=Math.max(0,o.desde-F.ds1_subsidio_uf-F.ds1_ahorro_min_uf);
         return `<tr style="${fuera(o)?'opacity:.55':''}"><td><b>${i+1}</b></td><td><b>${esc(o.proyecto)}</b>${esWa(o)?'<span class="nuevo" style="background:#25d366">WhatsApp</span>':''}${fuera(o)?'<span class="nuevo" style="background:#94a3b8">sobre el máximo</span>':''}${o.agregado&&hace(o.agregado)&&o.agregado!=='2026-12-14'?'<span class="nuevo">nuevo</span>':''}<br><span class="fact-sub">${esc(o.comuna)} · ${esc(o.inmobiliaria||'')}</span>${o.nota?'<br><span class="fact-sub">'+esc(o.nota)+'</span>':''}</td>`+
         `<td style="white-space:nowrap">${o.puntaje!=null?'<b>'+o.puntaje.toFixed(1)+'</b><br><span style="color:#f59e0b">'+est(o.puntaje)+'</span>':'—'}</td>`+
@@ -1809,8 +1811,9 @@ function rDeptos(){
         `<td>${esc(o.entrega||'')}<br><span class="fact-sub">${/inmediata/i.test(o.entrega||'')?'IVA exento probable':'Sin IVA exento'}</span></td>`+
         `<td style="white-space:nowrap">${uf(pie)}<br><span class="fact-sub">${mm(pie)}</span></td>`+
         `<td style="white-space:nowrap">Tu pie ${uf(F.ds1_ahorro_min_uf)} (${mm(F.ds1_ahorro_min_uf)})<br><span class="fact-sub">+ subsidio ${uf(F.ds1_subsidio_uf)} · crédito ${uf(cred)}</span></td>`+
+        `<td style="white-space:nowrap">${fuentes(o)}</td>`+
         `<td><a href="${o.url}" target="_blank" rel="noopener">Ver ↗</a></td></tr>`; }).join('')+
-      (L2.length?'':'<tr><td colspan="9" class="fact-sub">Sin opciones guardadas para esta comuna todavía.</td></tr>');
+      (L2.length?'':'<tr><td colspan="10" class="fact-sub">Sin opciones guardadas para esta comuna todavía.</td></tr>');
     $('dpOpcSub').textContent=(J.ranking||J.criterio||'')+' · '+(F.nota||'')+' · Revisado el '+(J.actualizado||'').split('-').reverse().join('-')+'.';
     $('dpOpcBus').innerHTML='Buscar más: '+(J.buscadores||[]).map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener">${esc(t)}</a>`).join(' · ');
   };

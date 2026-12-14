@@ -1583,5 +1583,21 @@
   "ds1_subsidio_uf": 400,
   "ds1_ahorro_min_uf": 200,
   "nota": "Pie sobre el precio 'desde' (unidad más barata). FOGAES: crédito hasta 90% → pie 10%. DS1 Tramo 4.000: subsidio fijo de 400 UF (viviendas de 2.200 a 4.000 UF) + tu ahorro mínimo de 200 UF; el banco financia el resto. En papel todos califican (nuevos y ≤ 4.000 UF); la aceptación del DS1 y FOGAES se confirma con la inmobiliaria y el banco. Suma ~2–3% de gastos operacionales (notaría, CBR, tasación)."
- }
+ },
+ "fuentes_url": {
+  "Portal": {
+   "Ñuñoa": "https://www.portalinmobiliario.com/venta/departamento/proyectos/nunoa-metropolitana",
+   "Macul": "https://www.portalinmobiliario.com/venta/departamento/proyectos/macul-metropolitana",
+   "Providencia": "https://www.portalinmobiliario.com/venta/departamento/proyectos/providencia-metropolitana"
+  },
+  "TOCTOC": {
+   "Ñuñoa": "https://www.toctoc.com/venta/departamento/metropolitana/nunoa",
+   "Macul": "https://www.toctoc.com/venta/departamento/metropolitana/macul"
+  },
+  "Enlace": {
+   "Ñuñoa": "https://www.enlaceinmobiliario.cl/metropolitano/listado/region-metropolitana/nunoa/",
+   "Macul": "https://www.enlaceinmobiliario.cl/metropolitano/listado/region-metropolitana/macul/departamento/superficie/precios/dormitorios/subsidio/"
+  }
+ },
+ "fuentes_fecha": "14-12-2026"
 }
