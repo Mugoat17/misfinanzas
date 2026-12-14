@@ -15,7 +15,7 @@
 <script>
 /* Mis Finanzas en GitHub Pages: reemplaza google.script.run por llamadas a la API de Apps Script */
 window.MF_API = "https://script.google.com/macros/s/AKfycbzOKINMfOnmsswO-fRz6DSMw8KZnthPzPzbpmkLAP1lsN0MbICcsejursnOXVp3t6NZ/exec";
-window.MF_VERSION = "2026.12.14-1855";
+window.MF_VERSION = "2026.12.14-1910";
 (function(){
   if (window.google && google.script) return;
   try { if (/[?&]nuevaclave/.test(location.search)) { localStorage.removeItem('mfToken'); history.replaceState(null, '', location.pathname); } } catch(e) {}   // ?nuevaclave → vuelve a pedir la clave
@@ -1790,19 +1790,19 @@ const DEPA={
 /* Opciones de deptos: vienen de deptos.json (lo actualiza una tarea programada cada semana) */
 function rDeptos(){
   const pintar=J=>{
-    const f=rDeptos._f||'Todas', L=(J.opciones||[]).filter(o=>f==='Todas'||o.comuna===f).sort((a,b)=>a.desde-b.desde);
-    const comunas=['Todas',...new Set((J.opciones||[]).map(o=>o.comuna))];
+    const f=rDeptos._f||'Todas', esWa=o=>(o.fuente||[]).includes('WhatsApp'), L=(J.opciones||[]).filter(o=>f==='Todas'||(f==='💬 WhatsApp'?esWa(o):o.comuna===f));
+    const comunas=['Todas',...new Set((J.opciones||[]).map(o=>o.comuna)),'💬 WhatsApp'];
     $('dpOpcSub').textContent=(J.criterio||'')+' · Revisado el '+(J.actualizado||'').split('-').reverse().join('-')+'.';
-    $('dpOpcF').innerHTML=comunas.map(c=>`<button class="${c===f?'on':''}" data-c="${esc(c)}">${esc(c)}${c==='Todas'?'':' ('+J.opciones.filter(o=>o.comuna===c).length+')'}</button>`).join('');
+    $('dpOpcF').innerHTML=comunas.map(c=>`<button class="${c===f?'on':''}" data-c="${esc(c)}">${esc(c)}${c==='Todas'?'':' ('+J.opciones.filter(o=>c==='💬 WhatsApp'?esWa(o):o.comuna===c).length+')'}</button>`).join('');
     $('dpOpcF').querySelectorAll('button').forEach(b=>b.onclick=()=>{ rDeptos._f=b.dataset.c; pintar(J); });
     const hace=d=>{ const n=diasA(d); return n>=-14; };
     const F=J.financiamiento||{uf_clp:41500,credito_max:.9,ds1_subsidio_uf:400,ds1_ahorro_min_uf:200};
     const uf=n=>'UF '+Math.round(n).toLocaleString('es-CL'), mm=n=>'~$'+(n*F.uf_clp/1e6).toLocaleString('es-CL',{maximumFractionDigits:1})+'M';
-    const L2=L.slice().sort((a,b)=>(b.puntaje||0)-(a.puntaje||0)||a.desde-b.desde);
+    const fuera=o=>o.desde>3300, L2=L.slice().sort((a,b)=>(fuera(a)-fuera(b))||(b.puntaje||0)-(a.puntaje||0)||a.desde-b.desde);
     const est=n=>'★'.repeat(Math.round(n))+'<span style="opacity:.25">'+'★'.repeat(5-Math.round(n))+'</span>';
     $('dpOpcT').innerHTML='<tr><th>#</th><th>Proyecto</th><th>Puntaje</th><th>1D 1B</th><th>2D 1B</th><th>Entrega</th><th>Pie con FOGAES (10% de la opción más barata)</th><th>Con DS1 + FOGAES</th><th></th></tr>'+
       L2.map((o,i)=>{ const pie=o.desde*(1-F.credito_max), cred=Math.max(0,o.desde-F.ds1_subsidio_uf-F.ds1_ahorro_min_uf);
-        return `<tr><td><b>${i+1}</b></td><td><b>${esc(o.proyecto)}</b>${o.agregado&&hace(o.agregado)&&o.agregado!=='2026-12-14'?'<span class="nuevo">nuevo</span>':''}<br><span class="fact-sub">${esc(o.comuna)} · ${esc(o.inmobiliaria||'')}</span>${o.nota?'<br><span class="fact-sub">'+esc(o.nota)+'</span>':''}</td>`+
+        return `<tr style="${fuera(o)?'opacity:.55':''}"><td><b>${i+1}</b></td><td><b>${esc(o.proyecto)}</b>${esWa(o)?'<span class="nuevo" style="background:#25d366">WhatsApp</span>':''}${fuera(o)?'<span class="nuevo" style="background:#94a3b8">sobre el máximo</span>':''}${o.agregado&&hace(o.agregado)&&o.agregado!=='2026-12-14'?'<span class="nuevo">nuevo</span>':''}<br><span class="fact-sub">${esc(o.comuna)} · ${esc(o.inmobiliaria||'')}</span>${o.nota?'<br><span class="fact-sub">'+esc(o.nota)+'</span>':''}</td>`+
         `<td style="white-space:nowrap">${o.puntaje!=null?'<b>'+o.puntaje.toFixed(1)+'</b><br><span style="color:#f59e0b">'+est(o.puntaje)+'</span>':'—'}</td>`+
         ['1D1B','2D1B'].map(k=>{ const t=(o.tipos||{})[k]; if(!t) return '<td class="fact-sub">—</td>';
           const ok=t.uf<=3300; return `<td style="white-space:nowrap;${ok?'':'opacity:.45'}">${t.est?'~':''}${uf(t.uf)}<br><span class="fact-sub">${t.est?'~':''}${t.m2} m²${ok?'':' · sobre el máximo'}</span></td>`; }).join('')+

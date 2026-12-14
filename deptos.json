@@ -32,7 +32,10 @@
      "m2": 50,
      "est": true
     }
-   }
+   },
+   "fuente": [
+    "Búsqueda"
+   ]
   },
   {
    "comuna": "Ñuñoa",
@@ -64,7 +67,11 @@
      "m2": 50,
      "est": true
     }
-   }
+   },
+   "fuente": [
+    "Búsqueda",
+    "WhatsApp"
+   ]
   },
   {
    "comuna": "Ñuñoa",
@@ -96,7 +103,10 @@
      "m2": 50,
      "est": true
     }
-   }
+   },
+   "fuente": [
+    "Búsqueda"
+   ]
   },
   {
    "comuna": "Ñuñoa",
@@ -128,7 +138,10 @@
      "m2": 50,
      "est": true
     }
-   }
+   },
+   "fuente": [
+    "Búsqueda"
+   ]
   },
   {
    "comuna": "Ñuñoa",
@@ -160,7 +173,10 @@
      "m2": 50,
      "est": true
     }
-   }
+   },
+   "fuente": [
+    "Búsqueda"
+   ]
   },
   {
    "comuna": "Ñuñoa",
@@ -192,7 +208,11 @@
      "m2": 50,
      "est": true
     }
-   }
+   },
+   "fuente": [
+    "Búsqueda",
+    "WhatsApp"
+   ]
   },
   {
    "comuna": "Ñuñoa",
@@ -224,7 +244,10 @@
      "m2": 50,
      "est": true
     }
-   }
+   },
+   "fuente": [
+    "Búsqueda"
+   ]
   },
   {
    "comuna": "Ñuñoa",
@@ -251,7 +274,10 @@
      "m2": 48.6,
      "est": false
     }
-   }
+   },
+   "fuente": [
+    "Búsqueda"
+   ]
   },
   {
    "comuna": "Macul",
@@ -283,7 +309,10 @@
      "m2": 50,
      "est": true
     }
-   }
+   },
+   "fuente": [
+    "Búsqueda"
+   ]
   },
   {
    "comuna": "Macul",
@@ -315,7 +344,10 @@
      "m2": 50,
      "est": true
     }
-   }
+   },
+   "fuente": [
+    "Búsqueda"
+   ]
   },
   {
    "comuna": "Macul",
@@ -347,7 +379,10 @@
      "m2": 50,
      "est": true
     }
-   }
+   },
+   "fuente": [
+    "Búsqueda"
+   ]
   },
   {
    "comuna": "Macul",
@@ -374,7 +409,230 @@
      "m2": 52.6,
      "est": false
     }
-   }
+   },
+   "fuente": [
+    "Búsqueda"
+   ]
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Panorama Cordillera (Vespucio 4641)",
+   "inmobiliaria": "Mena y Ovalle",
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://v4641.cl/",
+   "tipos": {
+    "1D1B": {
+     "uf": 2611,
+     "m2": 31.0,
+     "est": false
+    }
+   },
+   "m2": "31–?",
+   "pts": {
+    "plusvalia": 4,
+    "vida": 3,
+    "metro": 5,
+    "precio": 4
+   },
+   "nota": "A 30 m de metro Las Torres (L4) · entrega inmediata · 1D1B desde 2.611 UF (31 m² útiles, chico) · los 2D son de 2 baños · Av. Vespucio (ruido)",
+   "desde": 2611,
+   "ufm2": 84.2,
+   "puntaje": 4.0,
+   "agregado": "2026-12-14",
+   "fuente": [
+    "WhatsApp"
+   ]
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Ñuñoa 2024 (Rodrigo de Araya)",
+   "inmobiliaria": "FDI",
+   "entrega": "Futura",
+   "tasa": false,
+   "url": "https://nunoa2024.cl/",
+   "tipos": {
+    "1D1B": {
+     "uf": 2900,
+     "m2": 37.3,
+     "est": true
+    }
+   },
+   "m2": "37–66",
+   "pts": {
+    "plusvalia": 4,
+    "vida": 4,
+    "metro": 4,
+    "precio": 2.5
+   },
+   "nota": "Calle Rodrigo de Araya, cerca del metro · venta en blanco (sin IVA exento) · precio no publicado: 1D1B estimado · los 2D son de 2 baños",
+   "desde": 2900,
+   "ufm2": 77.7,
+   "puntaje": 3.55,
+   "agregado": "2026-12-14",
+   "fuente": [
+    "WhatsApp"
+   ]
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Metropolitan Park Ñuñoa (VM 1500)",
+   "inmobiliaria": "Imagina",
+   "entrega": "Futura",
+   "tasa": false,
+   "url": "https://www.imagina.cl/departamentos-en-venta/nunoa/vm-1500/",
+   "tipos": {
+    "1D1B": {
+     "uf": 3310,
+     "m2": 38,
+     "est": true
+    },
+    "2D1B": {
+     "uf": 4360,
+     "m2": 50,
+     "est": true
+    }
+   },
+   "m2": "34–56",
+   "pts": {
+    "plusvalia": 4,
+    "vida": 3,
+    "metro": 4,
+    "precio": 2
+   },
+   "nota": "Vicuña Mackenna 1500, cerca de metro Ñuble e Irarrázaval · parque interior · desde 2.992 UF pero es estudio; el 1D quedaría justo en el límite · entrega futura",
+   "desde": 3310,
+   "ufm2": 87.1,
+   "puntaje": 3.2,
+   "agregado": "2026-12-14",
+   "fuente": [
+    "WhatsApp"
+   ]
+  },
+  {
+   "comuna": "La Florida",
+   "proyecto": "Aires La Florida 2",
+   "inmobiliaria": "Ecasa",
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://ecasa.cl/proyecto/aires-la-florida-2",
+   "tipos": {
+    "1D1B": {
+     "uf": 2450,
+     "m2": 30,
+     "est": true
+    },
+    "2D1B": {
+     "uf": 3000,
+     "m2": 41.1,
+     "est": true
+    }
+   },
+   "m2": "20–50",
+   "pts": {
+    "plusvalia": 2,
+    "vida": 3,
+    "metro": 3,
+    "precio": 4
+   },
+   "nota": "Fuera de tus comunas · \"compra sin IVA\" · tiene 2D1B de 41 m² (precio no publicado, estimado) · desde 2.170 UF es estudio",
+   "desde": 2450,
+   "ufm2": 81.7,
+   "puntaje": 3.0,
+   "agregado": "2026-12-14",
+   "fuente": [
+    "WhatsApp"
+   ]
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Smart Too",
+   "inmobiliaria": "Imagina",
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://www.imagina.cl/departamentos-en-venta/nunoa/smart-too-nunoa/",
+   "tipos": {
+    "1D1B": {
+     "uf": 3528,
+     "m2": 40,
+     "est": true
+    }
+   },
+   "m2": "–75",
+   "pts": {
+    "plusvalia": 4,
+    "vida": 4,
+    "metro": 5,
+    "precio": 1.5
+   },
+   "nota": "A pasos de metro Irarrázaval y Parque Bustamante · inmediata · desde 3.528 UF: sobre tu máximo",
+   "desde": 3528,
+   "ufm2": 88.2,
+   "puntaje": 3.45,
+   "agregado": "2026-12-14",
+   "fuente": [
+    "WhatsApp"
+   ]
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Los Alerces 2222",
+   "inmobiliaria": "Manquehue",
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://inmobiliariamanquehue.com/los-alerces/",
+   "tipos": {
+    "1D1B": {
+     "uf": 4990,
+     "m2": 34.4,
+     "est": false
+    }
+   },
+   "m2": "34–69",
+   "pts": {
+    "plusvalia": 4,
+    "vida": 5,
+    "metro": 3,
+    "precio": 1
+   },
+   "nota": "Barrio tranquilo cerca del futuro Parque Estadio Nacional · desde 4.990 UF: sobre el tope del DS1 (4.000 UF)",
+   "desde": 4990,
+   "ufm2": 145.1,
+   "puntaje": 3.1,
+   "agregado": "2026-12-14",
+   "fuente": [
+    "WhatsApp"
+   ]
+  },
+  {
+   "comuna": "La Florida",
+   "proyecto": "Vicuña Mackenna 11508",
+   "inmobiliaria": "Manquehue",
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://inmobiliariamanquehue.com/vicuna-mackenna/",
+   "tipos": {
+    "2D1B": {
+     "uf": 4114,
+     "m2": 34.1,
+     "est": false
+    }
+   },
+   "m2": "34–78",
+   "pts": {
+    "plusvalia": 2,
+    "vida": 3,
+    "metro": 4,
+    "precio": 1
+   },
+   "nota": "Fuera de tus comunas · 7 min a pie de metro Los Quillayes · desde 4.114 UF: sobre el tope del DS1",
+   "desde": 4114,
+   "ufm2": 120.6,
+   "puntaje": 2.3,
+   "agregado": "2026-12-14",
+   "fuente": [
+    "WhatsApp"
+   ]
   }
  ],
  "buscadores": [
@@ -393,6 +651,14 @@
   [
    "Proyectos con subsidio · BancoEstado",
    "https://bancoestado.enlaceinmobiliario.cl/listado/region-metropolitana/propiedades/todas/superficie/precios/dormitorios/subsidio"
+  ],
+  [
+   "Ñuñoa · BancoEstado (de WhatsApp)",
+   "https://bancoestado.enlaceinmobiliario.cl/listado/region-metropolitana/nunoa"
+  ],
+  [
+   "Ñuñoa proyectos · Portal Inmobiliario (de WhatsApp)",
+   "https://www.portalinmobiliario.com/venta/departamento/proyectos/nunoa-metropolitana"
   ]
  ],
  "ranking": "Puntaje 1–5: plusvalía 30% · calidad de vida 20% · cercanía a metro 20% · precio/calidad 30% (UF/m², tamaño, y entrega inmediata por la exención de IVA). Evaluación propia con datos públicos; la ubicación exacta y el metro de varios se confirman al cotizar.",
