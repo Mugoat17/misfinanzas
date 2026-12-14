@@ -33,7 +33,9 @@
     "plusvalia": 4,
     "vida": 4,
     "metro": 3,
-    "precio": 3.5
+    "precio": 3.5,
+    "precio_base": 3.5,
+    "bono2D": 0
    },
    "puntaje": 3.65,
    "nota": "Zañartu 980 · Estadio Nacional"
@@ -69,7 +71,9 @@
     "plusvalia": 4,
     "vida": 4,
     "metro": 3,
-    "precio": 2
+    "precio": 2,
+    "precio_base": 2,
+    "bono2D": 0
    },
    "puntaje": 3.2,
    "nota": "Guillermo Mann 1401 · Estadio Nacional · Portal lo muestra entre 2.996 y 3.357 UF según la oferta · TOCTOC: desde 3.561 UF"
@@ -106,7 +110,9 @@
     "plusvalia": 4,
     "vida": 4,
     "metro": 3,
-    "precio": 2.5
+    "precio": 2.5,
+    "precio_base": 2.5,
+    "bono2D": 0
    },
    "puntaje": 3.35,
    "nota": "Rodrigo de Araya 1600 · Estadio Nacional · TOCTOC: desde 2.469 UF"
@@ -142,7 +148,9 @@
     "plusvalia": 5,
     "vida": 3,
     "metro": 4,
-    "precio": 2.5
+    "precio": 2.5,
+    "precio_base": 2.5,
+    "bono2D": 0
    },
    "puntaje": 3.65,
    "nota": "Av. Vicuña Mackenna 1432 · Metro Ñuble · Precio varía entre portales (2.695–3.605 UF): confirmar · TOCTOC: desde 3.381 UF"
@@ -178,7 +186,9 @@
     "plusvalia": 4,
     "vida": 4,
     "metro": 3,
-    "precio": 3.5
+    "precio": 3.5,
+    "precio_base": 3.5,
+    "bono2D": 0
    },
    "puntaje": 3.65,
    "nota": "Av. Marathón 1943 · Estadio Nacional · Venta en blanco"
@@ -214,7 +224,9 @@
     "plusvalia": 4,
     "vida": 4,
     "metro": 3,
-    "precio": 1.5
+    "precio": 1.5,
+    "precio_base": 1.5,
+    "bono2D": 0
    },
    "puntaje": 3.05,
    "nota": "José Pedro Alessandri 1427 · Estadio Nacional · Venta en blanco · TOCTOC: desde 3.401 UF"
@@ -244,7 +256,9 @@
     "plusvalia": 4,
     "vida": 4,
     "metro": 3,
-    "precio": 3
+    "precio": 3,
+    "precio_base": 3,
+    "bono2D": 0
    },
    "puntaje": 3.5,
    "nota": "Nelson 1825 (entre Zañartu y Los Alerces) · Estadio Nacional · Solo 1D, quedan 2 unidades"
@@ -280,7 +294,9 @@
     "plusvalia": 4,
     "vida": 4,
     "metro": 3,
-    "precio": 3
+    "precio": 3,
+    "precio_base": 3,
+    "bono2D": 0
    },
    "puntaje": 3.5,
    "nota": "Guillermo Mann 1305 · Estadio Nacional"
@@ -316,7 +332,9 @@
     "plusvalia": 4,
     "vida": 4,
     "metro": 3,
-    "precio": 2
+    "precio": 2,
+    "precio_base": 2,
+    "bono2D": 0
    },
    "puntaje": 3.2,
    "nota": "Zañartu 1680 · Estadio Nacional"
@@ -352,7 +370,9 @@
     "plusvalia": 5,
     "vida": 4,
     "metro": 4,
-    "precio": 3.5
+    "precio": 3.5,
+    "precio_base": 3.5,
+    "bono2D": 0
    },
    "puntaje": 4.15,
    "nota": "San Eugenio 510 · Metro Ñuble"
@@ -388,7 +408,9 @@
     "plusvalia": 4,
     "vida": 4,
     "metro": 3,
-    "precio": 3.5
+    "precio": 3.5,
+    "precio_base": 3.5,
+    "bono2D": 0
    },
    "puntaje": 3.65,
    "nota": "Francisco Meneses 1580 · Estadio Nacional · Venta en blanco"
@@ -424,7 +446,9 @@
     "plusvalia": 5,
     "vida": 3,
     "metro": 4,
-    "precio": 1.5
+    "precio": 1.5,
+    "precio_base": 1.5,
+    "bono2D": 0
    },
    "puntaje": 3.35,
    "nota": "Av. Vicuña Mackenna 1500 · Metro Ñuble e Irarrázaval · Venta en verde · parque interior"
@@ -459,7 +483,9 @@
     "plusvalia": 4,
     "vida": 4,
     "metro": 3,
-    "precio": 1.5
+    "precio": 1.5,
+    "precio_base": 1.5,
+    "bono2D": 0
    },
    "puntaje": 3.05,
    "nota": "Castillo Urizar 1987 · Estadio Nacional · Venta en blanco"
@@ -494,7 +520,9 @@
     "plusvalia": 4,
     "vida": 4,
     "metro": 3,
-    "precio": 2.5
+    "precio": 2.5,
+    "precio_base": 2.5,
+    "bono2D": 0
    },
    "puntaje": 3.35,
    "nota": "Av. Marathon 2040 · Estadio Nacional · Venta en verde"
@@ -530,7 +558,9 @@
     "plusvalia": 5,
     "vida": 4,
     "metro": 4,
-    "precio": 2.5
+    "precio": 2.5,
+    "precio_base": 2.5,
+    "bono2D": 0
    },
    "puntaje": 3.85,
    "nota": "Domingo Faustino Sarmiento 55 · Metro Monseñor Eyzaguirre · TOCTOC lo publica desde 3.500 UF: confirmar · TOCTOC: desde 3.500 UF"
@@ -566,7 +596,9 @@
     "plusvalia": 5,
     "vida": 3,
     "metro": 4,
-    "precio": 1.5
+    "precio": 1.5,
+    "precio_base": 1.5,
+    "bono2D": 0
    },
    "puntaje": 3.35,
    "nota": "Av. Irarrázaval 1115 · Metro Monseñor Eyzaguirre · Venta en blanco · Portal 3.372 UF"
@@ -602,7 +634,9 @@
     "plusvalia": 4,
     "vida": 4,
     "metro": 3,
-    "precio": 3.5
+    "precio": 3.5,
+    "precio_base": 3.5,
+    "bono2D": 0
    },
    "puntaje": 3.65,
    "nota": "Francisco de Paula 2024 · Estadio Nacional · Pronta entrega · los 2D son de 2 baños"
@@ -638,7 +672,9 @@
     "plusvalia": 4,
     "vida": 4,
     "metro": 3,
-    "precio": 3.5
+    "precio": 3.5,
+    "precio_base": 3.5,
+    "bono2D": 0
    },
    "puntaje": 3.65,
    "nota": "Zañartu · Estadio Nacional"
@@ -674,7 +710,9 @@
     "plusvalia": 4,
     "vida": 3,
     "metro": 4,
-    "precio": 3.5
+    "precio": 3.5,
+    "precio_base": 3.5,
+    "bono2D": 0
    },
    "puntaje": 3.65,
    "nota": "Aysén 115 · Metro Carlos Valdovinos · Venta en blanco"
@@ -710,7 +748,9 @@
     "plusvalia": 3,
     "vida": 3,
     "metro": 3,
-    "precio": 4
+    "precio": 4,
+    "precio_base": 4,
+    "bono2D": 0
    },
    "puntaje": 3.3,
    "nota": "Monseñor Carlos Casanueva 3130 · Campus San Joaquín · TOCTOC: desde 3.566 UF"
@@ -746,7 +786,9 @@
     "plusvalia": 4,
     "vida": 2,
     "metro": 4,
-    "precio": 2.5
+    "precio": 2.5,
+    "precio_base": 2.5,
+    "bono2D": 0
    },
    "puntaje": 3.15,
    "nota": "Av. Vicuña Mackenna 3826 · Metro Carlos Valdovinos · Pronta entrega · TOCTOC: desde 2.443 UF"
@@ -783,9 +825,11 @@
     "plusvalia": 3,
     "vida": 3,
     "metro": 3,
-    "precio": 4
+    "precio": 4,
+    "precio_base": 4,
+    "bono2D": 1.0
    },
-   "puntaje": 3.3,
+   "puntaje": 3.8,
    "nota": "Los Clarines 3050 · Las Dalias · 2D desde 3.194 UF (46–55 m²) en Portal"
   },
   {
@@ -819,7 +863,9 @@
     "plusvalia": 3,
     "vida": 3,
     "metro": 3,
-    "precio": 3.0
+    "precio": 3.0,
+    "precio_base": 3.0,
+    "bono2D": 0
    },
    "puntaje": 3.0,
    "nota": "Gregorio de la Fuente 3040 · Las Dalias · Venta en blanco"
@@ -855,7 +901,9 @@
     "plusvalia": 4,
     "vida": 3,
     "metro": 4,
-    "precio": 3.5
+    "precio": 3.5,
+    "precio_base": 3.5,
+    "bono2D": 0
    },
    "puntaje": 3.65,
    "nota": "Av. Quilín 139 · Metro Carlos Valdovinos · Portal 2.990 UF"
@@ -890,7 +938,9 @@
     "plusvalia": 4,
     "vida": 2,
     "metro": 4,
-    "precio": 3.5
+    "precio": 3.5,
+    "precio_base": 3.5,
+    "bono2D": 0
    },
    "puntaje": 3.45,
    "nota": "Av. Vicuña Mackenna 3451 · Metro Carlos Valdovinos · Venta en blanco"
@@ -925,7 +975,9 @@
     "plusvalia": 3,
     "vida": 3,
     "metro": 3,
-    "precio": 3.5
+    "precio": 3.5,
+    "precio_base": 3.5,
+    "bono2D": 0
    },
    "puntaje": 3.15,
    "nota": "Exequiel Fernández 3526 · Escuela Agrícola"
@@ -960,7 +1012,9 @@
     "plusvalia": 4,
     "vida": 2,
     "metro": 4,
-    "precio": 3.0
+    "precio": 3.0,
+    "precio_base": 3.0,
+    "bono2D": 0
    },
    "puntaje": 3.3,
    "nota": "Av. Macul 5701 · Metro Las Torres · Venta en blanco"
@@ -996,9 +1050,11 @@
     "plusvalia": 4,
     "vida": 3,
     "metro": 4,
-    "precio": 5
+    "precio": 5,
+    "precio_base": 5,
+    "bono2D": 0.5
    },
-   "puntaje": 4.1,
+   "puntaje": 4.2,
    "nota": "Ramón Cruz 3291 · Metro Quilín · Unidades amplias (desde 44 m²) · TOCTOC: desde 3.412 UF"
   },
   {
@@ -1031,7 +1087,9 @@
     "plusvalia": 4,
     "vida": 2,
     "metro": 4,
-    "precio": 2.5
+    "precio": 2.5,
+    "precio_base": 2.5,
+    "bono2D": 0
    },
    "puntaje": 3.15,
    "nota": "Av. Vicuña Mackenna 3798 · Metro Carlos Valdovinos · Venta en verde"
@@ -1067,7 +1125,9 @@
     "plusvalia": 4,
     "vida": 2,
     "metro": 4,
-    "precio": 3.5
+    "precio": 3.5,
+    "precio_base": 3.5,
+    "bono2D": 0
    },
    "puntaje": 3.45,
    "nota": "Av. Vicuña Mackenna 3150 · Metro Rodrigo de Araya · Venta en verde"
@@ -1102,7 +1162,9 @@
     "plusvalia": 3,
     "vida": 3,
     "metro": 3,
-    "precio": 2.5
+    "precio": 2.5,
+    "precio_base": 2.5,
+    "bono2D": 0
    },
    "puntaje": 2.85,
    "nota": "Arturo Gozalvez 3250 · Villa Macul · Venta en blanco"
@@ -1137,7 +1199,9 @@
     "plusvalia": 3,
     "vida": 3,
     "metro": 3,
-    "precio": 3.5
+    "precio": 3.5,
+    "precio_base": 3.5,
+    "bono2D": 0
    },
    "puntaje": 3.15,
    "nota": "Exequiel Fernández 3430 · Escuela Agrícola"
@@ -1172,7 +1236,9 @@
     "plusvalia": 3,
     "vida": 3,
     "metro": 3,
-    "precio": 5
+    "precio": 5,
+    "precio_base": 5,
+    "bono2D": 0
    },
    "puntaje": 3.6,
    "nota": "Exequiel Fernández 3490"
@@ -1207,7 +1273,9 @@
     "plusvalia": 4,
     "vida": 2,
     "metro": 4,
-    "precio": 3.5
+    "precio": 3.5,
+    "precio_base": 3.5,
+    "bono2D": 0
    },
    "puntaje": 3.45,
    "nota": "Av. Américo Vespucio 4453 · Metro Las Torres · Venta en blanco"
@@ -1242,7 +1310,9 @@
     "plusvalia": 4,
     "vida": 2,
     "metro": 3,
-    "precio": 1.5
+    "precio": 1.5,
+    "precio_base": 1.5,
+    "bono2D": 0
    },
    "puntaje": 2.65,
    "nota": "Av. Macul 3803 · Escuela Agrícola (futura Línea 8) · Venta en blanco"
@@ -1277,7 +1347,9 @@
     "plusvalia": 3,
     "vida": 3,
     "metro": 3,
-    "precio": 1.5
+    "precio": 1.5,
+    "precio_base": 1.5,
+    "bono2D": 0
    },
    "puntaje": 2.55,
    "nota": "Mayor Abe 3090 · Las Dalias · Venta en blanco"
@@ -1312,7 +1384,9 @@
     "plusvalia": 3,
     "vida": 3,
     "metro": 3,
-    "precio": 3
+    "precio": 3,
+    "precio_base": 3,
+    "bono2D": 0
    },
    "puntaje": 3.0,
    "nota": "Macul 3401"
@@ -1348,7 +1422,9 @@
     "plusvalia": 3,
     "vida": 3,
     "metro": 3,
-    "precio": 3.5
+    "precio": 3.5,
+    "precio_base": 3.5,
+    "bono2D": 0
    },
    "puntaje": 3.15,
    "nota": "Exequiel Fernández · Escuela Agrícola · TOCTOC: desde 3.076 UF"
@@ -1383,7 +1459,9 @@
     "plusvalia": 4,
     "vida": 3,
     "metro": 4,
-    "precio": 3.5
+    "precio": 3.5,
+    "precio_base": 3.5,
+    "bono2D": 0
    },
    "puntaje": 3.65,
    "nota": "Av. Quilín · Metro Quilín"
@@ -1419,7 +1497,9 @@
     "plusvalia": 4,
     "vida": 2,
     "metro": 5,
-    "precio": 3.5
+    "precio": 3.5,
+    "precio_base": 3.5,
+    "bono2D": 0
    },
    "puntaje": 3.65,
    "nota": "Av. Américo Vespucio 4641 · Metro Las Torres (30 m) · Cotizado el 14-12: depto 403-B (1D1B, 31,18 m² + 4,25 m² terraza, piso 4, norte) 2.630 UF + estacionamiento 366 + bodega 105 = 3.101 UF · los 2D son de 2 baños · TOCTOC: desde 2.748 UF"
@@ -1448,12 +1528,14 @@
     "plusvalia": 2,
     "vida": 3,
     "metro": 3,
-    "precio": 4
+    "precio": 4,
+    "precio_base": 4,
+    "bono2D": 0.5
    },
    "nota": "Fuera de tus comunas · \"compra sin IVA\" · tiene 2D1B de 41 m² (precio no publicado, estimado) · desde 2.170 UF es estudio",
    "desde": 2450,
    "ufm2": 81.7,
-   "puntaje": 3.0,
+   "puntaje": 3.25,
    "agregado": "2026-12-14",
    "fuente": [
     "WhatsApp"
@@ -1478,7 +1560,9 @@
     "plusvalia": 4,
     "vida": 4,
     "metro": 5,
-    "precio": 1.5
+    "precio": 1.5,
+    "precio_base": 1.5,
+    "bono2D": 0
    },
    "nota": "A pasos de metro Irarrázaval y Parque Bustamante · inmediata · desde 3.528 UF: sobre tu máximo",
    "desde": 3528,
@@ -1508,7 +1592,9 @@
     "plusvalia": 4,
     "vida": 5,
     "metro": 3,
-    "precio": 1
+    "precio": 1,
+    "precio_base": 1,
+    "bono2D": 0
    },
    "nota": "Barrio tranquilo cerca del futuro Parque Estadio Nacional · desde 4.990 UF: sobre el tope del DS1 (4.000 UF)",
    "desde": 4990,
@@ -1538,7 +1624,9 @@
     "plusvalia": 2,
     "vida": 3,
     "metro": 4,
-    "precio": 1
+    "precio": 1,
+    "precio_base": 1,
+    "bono2D": 0
    },
    "nota": "Fuera de tus comunas · 7 min a pie de metro Los Quillayes · desde 4.114 UF: sobre el tope del DS1",
    "desde": 4114,
@@ -1576,7 +1664,7 @@
    "https://bancoestado.enlaceinmobiliario.cl/listado/region-metropolitana/propiedades/todas/superficie/precios/dormitorios/subsidio"
   ]
  ],
- "ranking": "Puntaje 1–5: plusvalía 30% · calidad de vida 20% · cercanía a metro 20% · precio/calidad 30% (UF/m², tamaño, y entrega inmediata por la exención de IVA). Evaluación propia con datos públicos; la ubicación exacta y el metro de varios se confirman al cotizar.",
+ "ranking": "Puntaje 1–5: plusvalía 30% · calidad de vida 20% · cercanía a metro 20% · precio/calidad 30% (UF/m², tamaño y entrega inmediata por la exención de IVA). Bono por 2D 1B a un valor razonable (≤ 3.300 UF): +1 en precio/calidad y +0,2 extra si el precio es real, la mitad si es estimado. Evaluación propia con datos públicos.",
  "financiamiento": {
   "uf_clp": 41500,
   "credito_max": 0.9,
