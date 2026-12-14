@@ -15,7 +15,7 @@
 <script>
 /* Mis Finanzas en GitHub Pages: reemplaza google.script.run por llamadas a la API de Apps Script */
 window.MF_API = "https://script.google.com/macros/s/AKfycbzOKINMfOnmsswO-fRz6DSMw8KZnthPzPzbpmkLAP1lsN0MbICcsejursnOXVp3t6NZ/exec";
-window.MF_VERSION = "2026.12.14-1800";
+window.MF_VERSION = "2026.12.14-1840";
 (function(){
   if (window.google && google.script) return;
   try { if (/[?&]nuevaclave/.test(location.search)) { localStorage.removeItem('mfToken'); history.replaceState(null, '', location.pathname); } } catch(e) {}   // ?nuevaclave → vuelve a pedir la clave
@@ -36,13 +36,25 @@ window.MF_VERSION = "2026.12.14-1800";
                                body: JSON.stringify({ fn: k, args: args, token: clave() }) })
           .then(function(r){ return r.json(); })
           .then(function(j){
-            if (j.ok) { if (ok) ok(j.data); return; }
+            if (j.ok) { if (j.lectura) modoInvitado(); if (ok) ok(j.data); return; }
+            if (j.lectura) { modoInvitado(); falla(new Error('Acceso solo de lectura: no se guardó nada')); return; }
             if (j.auth) { try { localStorage.removeItem('mfToken'); } catch(e) {} }
             falla(new Error(j.error || 'Error'));
           })
           .catch(function(e){ falla(new Error('No pude conectarme con tu planilla: ' + e.message)); });
       };
     }});
+  }
+  /* Clave de invitado (solo lectura): la planilla responde lectura:true → se ocultan las opciones de editar */
+  function modoInvitado(){
+    if (window.MF_LECTURA) return; window.MF_LECTURA = true;
+    var aplicar = function(){
+      document.body.classList.add('lectura');
+      if (!document.getElementById('mfInvitado')) { var b = document.createElement('div'); b.id = 'mfInvitado'; b.textContent = '👀 Modo invitado · solo lectura';
+        b.style.cssText = 'position:fixed;top:calc(8px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:9998;padding:6px 14px;border-radius:999px;background:#334155;color:#fff;font:600 12px system-ui;box-shadow:0 6px 18px rgba(0,0,0,.3);pointer-events:none';
+        document.body.appendChild(b); }
+    };
+    if (document.body) aplicar(); else document.addEventListener('DOMContentLoaded', aplicar);
   }
   window.google = { script: { run: runner(null, null) } };
 })();
@@ -740,6 +752,7 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.se
   .dp-dato p{margin:0;font-size:12.5px;color:var(--muted)} .dp-dato p b{color:var(--text)}
   .dp-dato .vence{display:inline-block;margin-top:8px;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;background:var(--incSoft);color:var(--inc)}
   #dpFuentes a{color:var(--accent);margin-right:10px;white-space:nowrap}
+  body.lectura .bt-ed, body.lectura .editar, body.lectura #pend, body.lectura [data-ed], body.lectura .fab{display:none!important}
   #dpOpcBus a,.dp-opc a{color:var(--accent);white-space:nowrap}
   .dp-opc th{text-align:left;font-weight:600;color:var(--muted);padding:6px 6px;font-size:12px}
   .dp-opc td{padding:7px 6px;border-top:1px solid var(--line);vertical-align:top}
@@ -3284,7 +3297,7 @@ function rPendientes(){
   const ahoraMin=Date.now()/6e4;
   /* Auto-confirmar (una vez por carga): lo que llegó por correo se marca como hecho; lo que lleva 3 h sin correo pasa solo a tus gastos:
      débito → Cuenta FAN (la cuenta del disponible del mes), crédito → Santander Crédito. */
-  if(!rPendientes._auto){ rPendientes._auto=true;
+  if(!rPendientes._auto&&!window.MF_LECTURA){ rPendientes._auto=true;
     const tareas=[...yaCorreo.map(p=>({fila:p.fila,descartar:true,_ok:'correo'})),
       ...L.filter(p=>apNombre(p)&&p.monto>0&&(()=>{ const t=minDe(p.fecha); return t!=null&&ahoraMin-t>=180; })())
           .map(p=>({fila:p.fila,monto:p.monto,nombre:p.compra||'Compra con Apple Pay',tarjeta:/d[eé]bito/i.test(p.tarjetaOriginal||p.tarjeta||'')?'Banco de Chile Cuenta FAN':'Santander Crédito',cuotas:1,categoria:'',fuera:false,_ok:'santander'}))];
@@ -3807,6 +3820,7 @@ function leerDisActual(){ const o={}; document.querySelectorAll('.tablero').forE
 function guardarDis(){
   const dp=DIS&&DIS._depa; DIS=leerDisActual(); if(dp) DIS._depa=dp;   // conserva las tareas del Departamento
   try{ localStorage.setItem('diseno',JSON.stringify(DIS)); }catch(e){}
+  if(window.MF_LECTURA) return;
   clearTimeout(tGuardar); tGuardar=setTimeout(()=>google.script.run.withFailureHandler(()=>{}).guardarDiseno(DIS),800);
 }
 function modoEdicion(on){
