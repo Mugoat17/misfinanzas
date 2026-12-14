@@ -15,7 +15,7 @@
 <script>
 /* Mis Finanzas en GitHub Pages: reemplaza google.script.run por llamadas a la API de Apps Script */
 window.MF_API = "https://script.google.com/macros/s/AKfycbzOKINMfOnmsswO-fRz6DSMw8KZnthPzPzbpmkLAP1lsN0MbICcsejursnOXVp3t6NZ/exec";
-window.MF_VERSION = "2026.12.14-1200";
+window.MF_VERSION = "2026.12.14-1630";
 (function(){
   if (window.google && google.script) return;
   try { if (/[?&]nuevaclave/.test(location.search)) { localStorage.removeItem('mfToken'); history.replaceState(null, '', location.pathname); } } catch(e) {}   // ?nuevaclave → vuelve a pedir la clave
@@ -740,6 +740,13 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.se
   .dp-dato p{margin:0;font-size:12.5px;color:var(--muted)} .dp-dato p b{color:var(--text)}
   .dp-dato .vence{display:inline-block;margin-top:8px;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;background:var(--incSoft);color:var(--inc)}
   #dpFuentes a{color:var(--accent);margin-right:10px;white-space:nowrap}
+  #dpOpcBus a,.dp-opc a{color:var(--accent);white-space:nowrap}
+  .dp-opc th{text-align:left;font-weight:600;color:var(--muted);padding:6px 6px;font-size:12px}
+  .dp-opc td{padding:7px 6px;border-top:1px solid var(--line);vertical-align:top}
+  .dp-opc .nuevo{font-size:10px;background:#22c55e;color:#fff;border-radius:6px;padding:1px 5px;margin-left:4px}
+  .dp-opc-f{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 8px}
+  .dp-opc-f button{border:1px solid var(--line);background:var(--panel);color:inherit;border-radius:14px;padding:3px 10px;font-size:12px;cursor:pointer}
+  .dp-opc-f button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
   #v-depa.dp-quieta .dp-tl li,#v-depa.dp-quieta .dp-tarea,#v-depa.dp-quieta .dp-chips span,#v-depa.dp-quieta .dp-dato,#v-depa.dp-quieta .dp-comp .riel i,#v-depa.dp-quieta .dp-hito.ok i{animation:none}
   #v-depa.dp-quieta .dp-piso i.on{animation:dpTitila 4s ease-in-out infinite}
   #v-depa.dp-quieta .dp-tarea.recien .dp-check{animation:pop .45s cubic-bezier(.2,.8,.2,1)}
@@ -1269,6 +1276,12 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.se
         <div class="cuadro" data-id="dpDs1" data-w="4" data-nombre="Por qué el DS1">
           <div class="panel"><h2 class="izq">💡 Por qué importa el DS1</h2><div id="dpDs1"></div></div>
         </div>
+        <div class="cuadro" data-id="dpOpc" data-w="12" data-nombre="Opciones de deptos">
+          <div class="panel"><h2 class="izq">🏢 Opciones de deptos (≤ 3.300 UF)</h2><div class="fact-sub" id="dpOpcSub"></div>
+            <div class="dp-opc-f" id="dpOpcF"></div>
+            <div style="overflow-x:auto"><table class="dp-opc" id="dpOpcT"></table></div>
+            <div class="fact-sub" id="dpOpcBus" style="margin-top:10px"></div></div>
+        </div>
         <div class="cuadro" data-id="dpDatos" data-w="12" data-nombre="Datos clave">
           <div class="panel"><h2 class="izq">📌 Datos clave (a octubre 2026)</h2><div class="dp-datos" id="dpDatos"></div>
             <div class="fact-sub" id="dpFuentes" style="margin-top:12px"></div></div>
@@ -1761,6 +1774,27 @@ const DEPA={
     ['SII · Ley de Reconstrucción','https://www.sii.cl/noticias/2026/191026noti01pcr.htm'],
     ['Círculo Verde · Ley 21.850','https://www.circuloverde.cl/vigencias-de-las-normas-tributarias-incluidas-en-la-ley-de-reconstruccion-nacional']]
 };
+/* Opciones de deptos: vienen de deptos.json (lo actualiza una tarea programada cada semana) */
+function rDeptos(){
+  const pintar=J=>{
+    const f=rDeptos._f||'Todas', L=(J.opciones||[]).filter(o=>f==='Todas'||o.comuna===f).sort((a,b)=>a.desde-b.desde);
+    const comunas=['Todas',...new Set((J.opciones||[]).map(o=>o.comuna))];
+    $('dpOpcSub').textContent=(J.criterio||'')+' · Revisado el '+(J.actualizado||'').split('-').reverse().join('-')+'.';
+    $('dpOpcF').innerHTML=comunas.map(c=>`<button class="${c===f?'on':''}" data-c="${esc(c)}">${esc(c)}${c==='Todas'?'':' ('+J.opciones.filter(o=>o.comuna===c).length+')'}</button>`).join('');
+    $('dpOpcF').querySelectorAll('button').forEach(b=>b.onclick=()=>{ rDeptos._f=b.dataset.c; pintar(J); });
+    const hace=d=>{ const n=diasA(d); return n>=-14; };
+    $('dpOpcT').innerHTML='<tr><th>Proyecto</th><th>Comuna</th><th>Desde</th><th>Entrega</th><th>IVA exento</th><th></th></tr>'+
+      L.map(o=>`<tr><td><b>${esc(o.proyecto)}</b>${o.inmobiliaria?'<br><span class="fact-sub">'+esc(o.inmobiliaria)+'</span>':''}${o.agregado&&hace(o.agregado)&&o.agregado!=='2026-12-14'?'<span class="nuevo">nuevo</span>':''}</td>`+
+        `<td>${esc(o.comuna)}</td><td>UF ${Number(o.desde).toLocaleString('es-CL')}</td><td>${esc(o.entrega||'')}</td>`+
+        `<td>${/inmediata/i.test(o.entrega||'')?'Probable (preguntar)':'No (sin recepción)'}</td>`+
+        `<td><a href="${o.url}" target="_blank" rel="noopener">Ver ↗</a></td></tr>`).join('')+
+      (L.length?'':'<tr><td colspan="6" class="fact-sub">Sin opciones guardadas para esta comuna todavía.</td></tr>');
+    $('dpOpcBus').innerHTML='Buscar más: '+(J.buscadores||[]).map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener">${esc(t)}</a>`).join(' · ');
+  };
+  if(rDeptos._J) return pintar(rDeptos._J);
+  fetch('./deptos.json?v='+Date.now()).then(r=>r.json()).then(J=>{ rDeptos._J=J; pintar(J); })
+    .catch(()=>{ $('dpOpcSub').textContent='No se pudieron cargar las opciones (sin conexión).'; });
+}
 function depaEstado(){
   let s=null; try{ s=(DIS&&DIS._depa)||JSON.parse(localStorage.getItem('mfDepa')||'null'); }catch(e){}
   s=s||{}; s.hechas=s.hechas||{}; s.ruta=s.ruta==='B'?'B':'A'; return s;
@@ -1892,6 +1926,7 @@ function rDepa(){
     dato('🧾','Exención de IVA · Ley 21.850','Del <b>01-12-2026 al 30-11-2027</b> (sirve una promesa firmada en ese plazo). Solo viviendas nuevas con recepción definitiva anterior al 17-10-2026 y en primera venta. La aplica el vendedor si quiere.','Promesa '+txtDias(diasA('2027-11-30')),1)+
     dato('🛡️','FOGAES + subsidio a la tasa','Garantía estatal que permite financiar con menos pie y rebaja de tasa. Vigentes hasta el <b>31-05-2028</b>.','Vence '+txtDias(diasA('2028-05-31')),2);
   $('dpFuentes').innerHTML='Fuentes: '+DEPA.fuentes.map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener">${esc(t)}</a>`).join('');
+  rDeptos();
 }
 function chispas(el){
   if(!el||quieto) return; const r=el.getBoundingClientRect(), E=['✨','🎉','🏠','⭐','🔑'];

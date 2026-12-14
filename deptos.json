@@ -1,0 +1,26 @@
+{
+  "actualizado": "2026-12-14",
+  "criterio": "Departamentos nuevos con precio desde ≤ 3.300 UF en Ñuñoa, Macul y Providencia, compatibles con DS1 Tramo 4.000 (tope 4.000 UF). La aceptación del DS1 y la exención de IVA se confirman con cada inmobiliaria.",
+  "opciones": [
+    {"comuna":"Ñuñoa","proyecto":"Byte","inmobiliaria":"","desde":2299,"entrega":"Inmediata","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/byte/6744/","agregado":"2026-12-14"},
+    {"comuna":"Ñuñoa","proyecto":"Edificio Zañartu 1179","inmobiliaria":"","desde":2454,"entrega":"Inmediata","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/edificio-zanartu-1179/9339/","agregado":"2026-12-14"},
+    {"comuna":"Ñuñoa","proyecto":"Edificio The Place","inmobiliaria":"","desde":2467,"entrega":"Inmediata","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/edificio-the-place/7475/","agregado":"2026-12-14"},
+    {"comuna":"Ñuñoa","proyecto":"Parque Araya","inmobiliaria":"","desde":2469,"entrega":"Futura","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/parque-araya/6507/","agregado":"2026-12-14"},
+    {"comuna":"Ñuñoa","proyecto":"Parque Meneses · Edificio B","inmobiliaria":"","desde":2653,"entrega":"Inmediata","tasa":false,"url":"https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/parque-meneses-edificio-b/5006/","agregado":"2026-12-14"},
+    {"comuna":"Ñuñoa","proyecto":"Marathon","inmobiliaria":"","desde":2850,"entrega":"Futura","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/marathon/9637/","agregado":"2026-12-14"},
+    {"comuna":"Ñuñoa","proyecto":"Edificio Zañartu Plaza","inmobiliaria":"","desde":2886,"entrega":"Futura","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/edificio-zanartu-plaza/9194/","agregado":"2026-12-14"},
+    {"comuna":"Ñuñoa","proyecto":"Guillermo Mann 1305","inmobiliaria":"","desde":2990,"entrega":"Inmediata","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/guillermo-mann-1305/7851/","agregado":"2026-12-14"},
+    {"comuna":"Ñuñoa","proyecto":"Copper","inmobiliaria":"","desde":3220,"entrega":"Inmediata","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/copper/5303/","agregado":"2026-12-14"},
+    {"comuna":"Macul","proyecto":"Edificio Quilín Plaza","inmobiliaria":"Absal","desde":2633,"entrega":"Futura","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/edificio-quilin-plaza/9195/","agregado":"2026-12-14"},
+    {"comuna":"Macul","proyecto":"Macul Oriente","inmobiliaria":"Copahue","desde":2800,"entrega":"Inmediata","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/macul-oriente/7487/","agregado":"2026-12-14"},
+    {"comuna":"Macul","proyecto":"Urbano Mackenna","inmobiliaria":"Nueva Cordillera","desde":2940,"entrega":"Futura","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/urbano-mackenna/9067/","agregado":"2026-12-14"},
+    {"comuna":"Macul","proyecto":"Exequiel","inmobiliaria":"Paz","desde":3033,"entrega":"Inmediata","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/exequiel/8263/","agregado":"2026-12-14"},
+    {"comuna":"Macul","proyecto":"Edificio Urban Up","inmobiliaria":"Procasa","desde":3194,"entrega":"Inmediata","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/edificio-urban-up/6279/","agregado":"2026-12-14"}
+  ],
+  "buscadores": [
+    ["Ñuñoa · Enlace Inmobiliario","https://www.enlaceinmobiliario.cl/metropolitano/listado/region-metropolitana/nunoa/"],
+    ["Macul · con subsidio (Enlace)","https://www.enlaceinmobiliario.cl/metropolitano/listado/region-metropolitana/macul/departamento/superficie/precios/dormitorios/subsidio/"],
+    ["Providencia · subsidio Minvu (Portal Inmobiliario)","https://www.portalinmobiliario.com/venta/departamento/profesional/providencia-metropolitana/_MINVU*SUBSIDY_8034723"],
+    ["Proyectos con subsidio · BancoEstado","https://bancoestado.enlaceinmobiliario.cl/listado/region-metropolitana/propiedades/todas/superficie/precios/dormitorios/subsidio"]
+  ]
+}
