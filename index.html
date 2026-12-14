@@ -15,7 +15,7 @@
 <script>
 /* Mis Finanzas en GitHub Pages: reemplaza google.script.run por llamadas a la API de Apps Script */
 window.MF_API = "https://script.google.com/macros/s/AKfycbzOKINMfOnmsswO-fRz6DSMw8KZnthPzPzbpmkLAP1lsN0MbICcsejursnOXVp3t6NZ/exec";
-window.MF_VERSION = "2026.12.03-1500";
+window.MF_VERSION = "2026.12.14-1200";
 (function(){
   if (window.google && google.script) return;
   try { if (/[?&]nuevaclave/.test(location.search)) { localStorage.removeItem('mfToken'); history.replaceState(null, '', location.pathname); } } catch(e) {}   // ?nuevaclave → vuelve a pedir la clave
@@ -3237,13 +3237,14 @@ function rPendientes(){
   const apNombre=p=>/apple pay|google pay|wallet/i.test(p.tienda||'');
   const yaCorreo=todos.filter(p=>apNombre(p)&&correoDePendiente(p)), L=todos.filter(p=>!yaCorreo.includes(p));
   const ahoraMin=Date.now()/6e4;
-  /* Auto-confirmar (una vez por carga): lo que llegó por correo se marca como hecho; lo que lleva 3 h sin correo es Santander y pasa solo a tus gastos. */
+  /* Auto-confirmar (una vez por carga): lo que llegó por correo se marca como hecho; lo que lleva 3 h sin correo pasa solo a tus gastos:
+     débito → Cuenta FAN (la cuenta del disponible del mes), crédito → Santander Crédito. */
   if(!rPendientes._auto){ rPendientes._auto=true;
     const tareas=[...yaCorreo.map(p=>({fila:p.fila,descartar:true,_ok:'correo'})),
       ...L.filter(p=>apNombre(p)&&p.monto>0&&(()=>{ const t=minDe(p.fecha); return t!=null&&ahoraMin-t>=180; })())
-          .map(p=>({fila:p.fila,monto:p.monto,nombre:p.compra||'Compra con Apple Pay',tarjeta:/d[eé]bito/i.test(p.tarjetaOriginal||p.tarjeta||'')?'Santander Débito':'Santander Crédito',cuotas:1,categoria:'',fuera:false,_ok:'santander'}))];
+          .map(p=>({fila:p.fila,monto:p.monto,nombre:p.compra||'Compra con Apple Pay',tarjeta:/d[eé]bito/i.test(p.tarjetaOriginal||p.tarjeta||'')?'Banco de Chile Cuenta FAN':'Santander Crédito',cuotas:1,categoria:'',fuera:false,_ok:'santander'}))];
     if(tareas.length){ let nS=0;
-      const sig=i=>{ if(i>=tareas.length){ if(nS) toast('💳 '+nS+' compra'+(nS>1?'s':'')+' con Apple Pay sin correo → registrada'+(nS>1?'s':'')+' como Santander'); cargar(true); return; }
+      const sig=i=>{ if(i>=tareas.length){ if(nS) toast('💳 '+nS+' compra'+(nS>1?'s':'')+' con Apple Pay sin correo → registrada'+(nS>1?'s':'')+' (débito = Cuenta FAN, crédito = Santander)'); cargar(true); return; }
         const t=tareas[i], ok=t._ok; delete t._ok;
         google.script.run.withSuccessHandler(()=>{ if(ok==='santander') nS++; sig(i+1); }).withFailureHandler(()=>sig(i+1)).completarPendiente(t); };
       sig(0); } }
