@@ -1,12 +1,12 @@
 {
  "actualizado": "2026-12-14",
- "criterio": "Departamentos nuevos con precio desde ≤ 3.300 UF en Ñuñoa, Macul y Providencia, compatibles con DS1 Tramo 4.000 (tope 4.000 UF). La aceptación del DS1 y la exención de IVA se confirman con cada inmobiliaria.",
+ "criterio": "Departamentos nuevos de 1 dormitorio + 1 baño o 2 dormitorios + 1 baño (sin estudios ni home studios) con precio ≤ 3.300 UF, en Ñuñoa, Macul y Providencia, compatibles con DS1 Tramo 4.000 y FOGAES. Precios con ~ son estimados (UF/m² del proyecto × superficie típica): confirmar al cotizar.",
  "opciones": [
   {
    "comuna": "Ñuñoa",
    "proyecto": "Byte",
    "inmobiliaria": "Contempla",
-   "desde": 2299,
+   "desde": 3013,
    "entrega": "Inmediata",
    "tasa": true,
    "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/byte/6744/",
@@ -17,16 +17,28 @@
     "plusvalia": 4,
     "vida": 4,
     "metro": 3,
-    "precio": 2
+    "precio": 2.5
    },
-   "puntaje": 3.2,
-   "nota": "El más barato pero la unidad de entrada es de 29 m² · metro por confirmar"
+   "puntaje": 3.35,
+   "nota": "Bajo el máximo solo hay 1D (estimado ~38 m²); la unidad más barata es un estudio de 29 m² (no considerado) · metro por confirmar",
+   "tipos": {
+    "1D1B": {
+     "uf": 3013,
+     "m2": 38,
+     "est": true
+    },
+    "2D1B": {
+     "uf": 3965,
+     "m2": 50,
+     "est": true
+    }
+   }
   },
   {
    "comuna": "Ñuñoa",
    "proyecto": "Edificio Zañartu 1179",
    "inmobiliaria": "Moller",
-   "desde": 2454,
+   "desde": 3108,
    "entrega": "Inmediata",
    "tasa": true,
    "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/edificio-zanartu-1179/9339/",
@@ -40,33 +52,25 @@
     "precio": 3
    },
    "puntaje": 3.5,
-   "nota": "Barrio Zañartu (consolidado) · inmediata · unidades de entrada chicas (30 m²)"
-  },
-  {
-   "comuna": "Ñuñoa",
-   "proyecto": "Edificio The Place",
-   "inmobiliaria": "Grupo Coloso",
-   "desde": 2467,
-   "entrega": "Inmediata",
-   "tasa": true,
-   "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/edificio-the-place/7475/",
-   "agregado": "2026-12-14",
-   "m2": "25–51",
-   "ufm2": 98.7,
-   "pts": {
-    "plusvalia": 4,
-    "vida": 4,
-    "metro": 3,
-    "precio": 1
-   },
-   "puntaje": 2.9,
-   "nota": "Estudios de 25 m²: UF/m² alto, más para arriendo que para vivir"
+   "nota": "Barrio Zañartu (consolidado) · inmediata · el 1D sale ~3.100 UF (estimado; la de 30 m² es estudio)",
+   "tipos": {
+    "1D1B": {
+     "uf": 3108,
+     "m2": 38,
+     "est": true
+    },
+    "2D1B": {
+     "uf": 4090,
+     "m2": 50,
+     "est": true
+    }
+   }
   },
   {
    "comuna": "Ñuñoa",
    "proyecto": "Parque Araya",
    "inmobiliaria": "Echeverría Izquierdo",
-   "desde": 2469,
+   "desde": 2934,
    "entrega": "Futura",
    "tasa": true,
    "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/parque-araya/6507/",
@@ -80,7 +84,19 @@
     "precio": 2.5
    },
    "puntaje": 3.55,
-   "nota": "Constructora de buena calidad · eje Rodrigo de Araya (L5) · entrega futura: sin IVA exento"
+   "nota": "Constructora de buena calidad · eje Rodrigo de Araya (L5) · entrega futura: sin IVA exento",
+   "tipos": {
+    "1D1B": {
+     "uf": 2934,
+     "m2": 38,
+     "est": true
+    },
+    "2D1B": {
+     "uf": 3860,
+     "m2": 50,
+     "est": true
+    }
+   }
   },
   {
    "comuna": "Ñuñoa",
@@ -100,7 +116,19 @@
     "precio": 4
    },
    "puntaje": 3.8,
-   "nota": "Muy buen UF/m² en Ñuñoa · inmediata · sin subsidio a la tasa · metro por confirmar"
+   "nota": "Muy buen UF/m² en Ñuñoa · inmediata · sin subsidio a la tasa · metro por confirmar",
+   "tipos": {
+    "1D1B": {
+     "uf": 2653,
+     "m2": 38.6,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 3400,
+     "m2": 50,
+     "est": true
+    }
+   }
   },
   {
    "comuna": "Ñuñoa",
@@ -120,7 +148,19 @@
     "precio": 2.5
    },
    "puntaje": 3.55,
-   "nota": "Socovesa (buena calidad) cerca del Estadio Nacional · entrega futura: sin exención de IVA"
+   "nota": "Socovesa (buena calidad) cerca del Estadio Nacional · entrega futura: sin exención de IVA",
+   "tipos": {
+    "1D1B": {
+     "uf": 2850,
+     "m2": 40.0,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 3560,
+     "m2": 50,
+     "est": true
+    }
+   }
   },
   {
    "comuna": "Ñuñoa",
@@ -140,7 +180,19 @@
     "precio": 2.5
    },
    "puntaje": 3.35,
-   "nota": "Barrio Zañartu · entrega futura: sin IVA exento"
+   "nota": "Barrio Zañartu · entrega futura: sin IVA exento",
+   "tipos": {
+    "1D1B": {
+     "uf": 2886,
+     "m2": 37.3,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 3900,
+     "m2": 50,
+     "est": true
+    }
+   }
   },
   {
    "comuna": "Ñuñoa",
@@ -160,7 +212,19 @@
     "precio": 4
    },
    "puntaje": 4.0,
-   "nota": "Sector Rodrigo de Araya/Ñuble (L5–L6) · entrega inmediata · buen rango de tamaños para 2 dormitorios"
+   "nota": "Sector Rodrigo de Araya/Ñuble (L5–L6) · entrega inmediata · buen rango de tamaños para 2 dormitorios",
+   "tipos": {
+    "1D1B": {
+     "uf": 2990,
+     "m2": 41.0,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 3645,
+     "m2": 50,
+     "est": true
+    }
+   }
   },
   {
    "comuna": "Ñuñoa",
@@ -180,13 +244,20 @@
     "precio": 5
    },
    "puntaje": 4.1,
-   "nota": "Unidades más grandes (48–52 m²) al menor UF/m² de Ñuñoa · entrega inmediata (opción IVA exento) · metro por confirmar"
+   "nota": "2D 1B dentro del máximo (48 m²) al menor UF/m² de Ñuñoa · entrega inmediata (opción IVA exento) · metro por confirmar",
+   "tipos": {
+    "2D1B": {
+     "uf": 3220,
+     "m2": 48.6,
+     "est": false
+    }
+   }
   },
   {
    "comuna": "Macul",
    "proyecto": "Edificio Quilín Plaza",
    "inmobiliaria": "Absal",
-   "desde": 2633,
+   "desde": 2941,
    "entrega": "Futura",
    "tasa": true,
    "url": "https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/edificio-quilin-plaza/9195/",
@@ -200,27 +271,19 @@
     "precio": 2.5
    },
    "puntaje": 3.55,
-   "nota": "Junto a metro Quilín (L4) y la futura Línea 8 por Av. Macul (plusvalía) · entrega futura: sin IVA exento"
-  },
-  {
-   "comuna": "Macul",
-   "proyecto": "Macul Oriente",
-   "inmobiliaria": "Copahue",
-   "desde": 2800,
-   "entrega": "Inmediata",
-   "tasa": true,
-   "url": "https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/macul-oriente/7487/",
-   "agregado": "2026-12-14",
-   "m2": "31–61",
-   "ufm2": 90.3,
-   "pts": {
-    "plusvalia": 3,
-    "vida": 3,
-    "metro": 3,
-    "precio": 2
-   },
-   "puntaje": 2.7,
-   "nota": "Unidades de entrada chicas (31 m²) con UF/m² alto"
+   "nota": "Junto a metro Quilín (L4) y la futura Línea 8 · 1D ~2.940 UF (estimado) · entrega futura: sin IVA exento",
+   "tipos": {
+    "1D1B": {
+     "uf": 2941,
+     "m2": 38,
+     "est": true
+    },
+    "2D1B": {
+     "uf": 3870,
+     "m2": 50,
+     "est": true
+    }
+   }
   },
   {
    "comuna": "Macul",
@@ -240,7 +303,19 @@
     "precio": 2.5
    },
    "puntaje": 2.85,
-   "nota": "Eje Vicuña Mackenna (L5 cerca, pero avenida ruidosa) · entrega futura"
+   "nota": "Eje Vicuña Mackenna (L5 cerca, pero avenida ruidosa) · entrega futura",
+   "tipos": {
+    "1D1B": {
+     "uf": 2940,
+     "m2": 41.4,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 3585,
+     "m2": 50,
+     "est": true
+    }
+   }
   },
   {
    "comuna": "Macul",
@@ -260,7 +335,19 @@
     "precio": 3
    },
    "puntaje": 3.0,
-   "nota": "Eje Exequiel Fernández · inmediata · UF/m² medio"
+   "nota": "Eje Exequiel Fernández · inmediata · UF/m² medio",
+   "tipos": {
+    "1D1B": {
+     "uf": 3033,
+     "m2": 37.2,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 4100,
+     "m2": 50,
+     "est": true
+    }
+   }
   },
   {
    "comuna": "Macul",
@@ -280,7 +367,14 @@
     "precio": 5
    },
    "puntaje": 3.6,
-   "nota": "El mejor UF/m² de la lista y deptos de 2D · Macul tiene menos plusvalía que Ñuñoa · metro por confirmar"
+   "nota": "El único con 2D 1B confirmado bajo 3.300 UF (52 m²) y el mejor UF/m² · Macul tiene menos plusvalía que Ñuñoa · metro por confirmar",
+   "tipos": {
+    "2D1B": {
+     "uf": 3194,
+     "m2": 52.6,
+     "est": false
+    }
+   }
   }
  ],
  "buscadores": [

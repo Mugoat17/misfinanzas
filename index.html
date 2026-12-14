@@ -15,7 +15,7 @@
 <script>
 /* Mis Finanzas en GitHub Pages: reemplaza google.script.run por llamadas a la API de Apps Script */
 window.MF_API = "https://script.google.com/macros/s/AKfycbzOKINMfOnmsswO-fRz6DSMw8KZnthPzPzbpmkLAP1lsN0MbICcsejursnOXVp3t6NZ/exec";
-window.MF_VERSION = "2026.12.14-1730";
+window.MF_VERSION = "2026.12.14-1800";
 (function(){
   if (window.google && google.script) return;
   try { if (/[?&]nuevaclave/.test(location.search)) { localStorage.removeItem('mfToken'); history.replaceState(null, '', location.pathname); } } catch(e) {}   // ?nuevaclave → vuelve a pedir la clave
@@ -1277,7 +1277,7 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.se
           <div class="panel"><h2 class="izq">💡 Por qué importa el DS1</h2><div id="dpDs1"></div></div>
         </div>
         <div class="cuadro" data-id="dpOpc" data-w="12" data-nombre="Opciones de deptos">
-          <div class="panel"><h2 class="izq">🏢 Opciones de deptos (≤ 3.300 UF) · de mejor a peor</h2><div class="fact-sub" id="dpOpcSub"></div>
+          <div class="panel"><h2 class="izq">🏢 Opciones de deptos · 1D o 2D con 1 baño ≤ 3.300 UF · de mejor a peor</h2><div class="fact-sub" id="dpOpcSub"></div>
             <div class="dp-opc-f" id="dpOpcF"></div>
             <div style="overflow-x:auto"><table class="dp-opc" id="dpOpcT"></table></div>
             <div class="fact-sub" id="dpOpcBus" style="margin-top:10px"></div></div>
@@ -1787,11 +1787,12 @@ function rDeptos(){
     const uf=n=>'UF '+Math.round(n).toLocaleString('es-CL'), mm=n=>'~$'+(n*F.uf_clp/1e6).toLocaleString('es-CL',{maximumFractionDigits:1})+'M';
     const L2=L.slice().sort((a,b)=>(b.puntaje||0)-(a.puntaje||0)||a.desde-b.desde);
     const est=n=>'★'.repeat(Math.round(n))+'<span style="opacity:.25">'+'★'.repeat(5-Math.round(n))+'</span>';
-    $('dpOpcT').innerHTML='<tr><th>#</th><th>Proyecto</th><th>Puntaje</th><th>Desde</th><th>m² · UF/m²</th><th>Entrega</th><th>Pie con FOGAES (10%)</th><th>Con DS1 + FOGAES</th><th></th></tr>'+
+    $('dpOpcT').innerHTML='<tr><th>#</th><th>Proyecto</th><th>Puntaje</th><th>1D 1B</th><th>2D 1B</th><th>Entrega</th><th>Pie con FOGAES (10% de la opción más barata)</th><th>Con DS1 + FOGAES</th><th></th></tr>'+
       L2.map((o,i)=>{ const pie=o.desde*(1-F.credito_max), cred=Math.max(0,o.desde-F.ds1_subsidio_uf-F.ds1_ahorro_min_uf);
         return `<tr><td><b>${i+1}</b></td><td><b>${esc(o.proyecto)}</b>${o.agregado&&hace(o.agregado)&&o.agregado!=='2026-12-14'?'<span class="nuevo">nuevo</span>':''}<br><span class="fact-sub">${esc(o.comuna)} · ${esc(o.inmobiliaria||'')}</span>${o.nota?'<br><span class="fact-sub">'+esc(o.nota)+'</span>':''}</td>`+
         `<td style="white-space:nowrap">${o.puntaje!=null?'<b>'+o.puntaje.toFixed(1)+'</b><br><span style="color:#f59e0b">'+est(o.puntaje)+'</span>':'—'}</td>`+
-        `<td style="white-space:nowrap">${uf(o.desde)}</td><td style="white-space:nowrap">${esc(o.m2||'')} m²<br><span class="fact-sub">${o.ufm2||''} UF/m²</span></td>`+
+        ['1D1B','2D1B'].map(k=>{ const t=(o.tipos||{})[k]; if(!t) return '<td class="fact-sub">—</td>';
+          const ok=t.uf<=3300; return `<td style="white-space:nowrap;${ok?'':'opacity:.45'}">${t.est?'~':''}${uf(t.uf)}<br><span class="fact-sub">${t.est?'~':''}${t.m2} m²${ok?'':' · sobre el máximo'}</span></td>`; }).join('')+
         `<td>${esc(o.entrega||'')}<br><span class="fact-sub">${/inmediata/i.test(o.entrega||'')?'IVA exento probable':'Sin IVA exento'}</span></td>`+
         `<td style="white-space:nowrap">${uf(pie)}<br><span class="fact-sub">${mm(pie)}</span></td>`+
         `<td style="white-space:nowrap">Tu pie ${uf(F.ds1_ahorro_min_uf)} (${mm(F.ds1_ahorro_min_uf)})<br><span class="fact-sub">+ subsidio ${uf(F.ds1_subsidio_uf)} · crédito ${uf(cred)}</span></td>`+
