@@ -1,26 +1,312 @@
 {
-  "actualizado": "2026-12-14",
-  "criterio": "Departamentos nuevos con precio desde ≤ 3.300 UF en Ñuñoa, Macul y Providencia, compatibles con DS1 Tramo 4.000 (tope 4.000 UF). La aceptación del DS1 y la exención de IVA se confirman con cada inmobiliaria.",
-  "opciones": [
-    {"comuna":"Ñuñoa","proyecto":"Byte","inmobiliaria":"","desde":2299,"entrega":"Inmediata","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/byte/6744/","agregado":"2026-12-14"},
-    {"comuna":"Ñuñoa","proyecto":"Edificio Zañartu 1179","inmobiliaria":"","desde":2454,"entrega":"Inmediata","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/edificio-zanartu-1179/9339/","agregado":"2026-12-14"},
-    {"comuna":"Ñuñoa","proyecto":"Edificio The Place","inmobiliaria":"","desde":2467,"entrega":"Inmediata","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/edificio-the-place/7475/","agregado":"2026-12-14"},
-    {"comuna":"Ñuñoa","proyecto":"Parque Araya","inmobiliaria":"","desde":2469,"entrega":"Futura","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/parque-araya/6507/","agregado":"2026-12-14"},
-    {"comuna":"Ñuñoa","proyecto":"Parque Meneses · Edificio B","inmobiliaria":"","desde":2653,"entrega":"Inmediata","tasa":false,"url":"https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/parque-meneses-edificio-b/5006/","agregado":"2026-12-14"},
-    {"comuna":"Ñuñoa","proyecto":"Marathon","inmobiliaria":"","desde":2850,"entrega":"Futura","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/marathon/9637/","agregado":"2026-12-14"},
-    {"comuna":"Ñuñoa","proyecto":"Edificio Zañartu Plaza","inmobiliaria":"","desde":2886,"entrega":"Futura","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/edificio-zanartu-plaza/9194/","agregado":"2026-12-14"},
-    {"comuna":"Ñuñoa","proyecto":"Guillermo Mann 1305","inmobiliaria":"","desde":2990,"entrega":"Inmediata","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/guillermo-mann-1305/7851/","agregado":"2026-12-14"},
-    {"comuna":"Ñuñoa","proyecto":"Copper","inmobiliaria":"","desde":3220,"entrega":"Inmediata","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/copper/5303/","agregado":"2026-12-14"},
-    {"comuna":"Macul","proyecto":"Edificio Quilín Plaza","inmobiliaria":"Absal","desde":2633,"entrega":"Futura","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/edificio-quilin-plaza/9195/","agregado":"2026-12-14"},
-    {"comuna":"Macul","proyecto":"Macul Oriente","inmobiliaria":"Copahue","desde":2800,"entrega":"Inmediata","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/macul-oriente/7487/","agregado":"2026-12-14"},
-    {"comuna":"Macul","proyecto":"Urbano Mackenna","inmobiliaria":"Nueva Cordillera","desde":2940,"entrega":"Futura","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/urbano-mackenna/9067/","agregado":"2026-12-14"},
-    {"comuna":"Macul","proyecto":"Exequiel","inmobiliaria":"Paz","desde":3033,"entrega":"Inmediata","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/exequiel/8263/","agregado":"2026-12-14"},
-    {"comuna":"Macul","proyecto":"Edificio Urban Up","inmobiliaria":"Procasa","desde":3194,"entrega":"Inmediata","tasa":true,"url":"https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/edificio-urban-up/6279/","agregado":"2026-12-14"}
+ "actualizado": "2026-12-14",
+ "criterio": "Departamentos nuevos con precio desde ≤ 3.300 UF en Ñuñoa, Macul y Providencia, compatibles con DS1 Tramo 4.000 (tope 4.000 UF). La aceptación del DS1 y la exención de IVA se confirman con cada inmobiliaria.",
+ "opciones": [
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Byte",
+   "inmobiliaria": "Contempla",
+   "desde": 2299,
+   "entrega": "Inmediata",
+   "tasa": true,
+   "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/byte/6744/",
+   "agregado": "2026-12-14",
+   "m2": "29–55",
+   "ufm2": 79.3,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 4,
+    "metro": 3,
+    "precio": 2
+   },
+   "puntaje": 3.2,
+   "nota": "El más barato pero la unidad de entrada es de 29 m² · metro por confirmar"
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Edificio Zañartu 1179",
+   "inmobiliaria": "Moller",
+   "desde": 2454,
+   "entrega": "Inmediata",
+   "tasa": true,
+   "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/edificio-zanartu-1179/9339/",
+   "agregado": "2026-12-14",
+   "m2": "30–58",
+   "ufm2": 81.8,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 4,
+    "metro": 3,
+    "precio": 3
+   },
+   "puntaje": 3.5,
+   "nota": "Barrio Zañartu (consolidado) · inmediata · unidades de entrada chicas (30 m²)"
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Edificio The Place",
+   "inmobiliaria": "Grupo Coloso",
+   "desde": 2467,
+   "entrega": "Inmediata",
+   "tasa": true,
+   "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/edificio-the-place/7475/",
+   "agregado": "2026-12-14",
+   "m2": "25–51",
+   "ufm2": 98.7,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 4,
+    "metro": 3,
+    "precio": 1
+   },
+   "puntaje": 2.9,
+   "nota": "Estudios de 25 m²: UF/m² alto, más para arriendo que para vivir"
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Parque Araya",
+   "inmobiliaria": "Echeverría Izquierdo",
+   "desde": 2469,
+   "entrega": "Futura",
+   "tasa": true,
+   "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/parque-araya/6507/",
+   "agregado": "2026-12-14",
+   "m2": "32–63",
+   "ufm2": 77.2,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 4,
+    "metro": 4,
+    "precio": 2.5
+   },
+   "puntaje": 3.55,
+   "nota": "Constructora de buena calidad · eje Rodrigo de Araya (L5) · entrega futura: sin IVA exento"
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Parque Meneses · Edificio B",
+   "inmobiliaria": "Sinergía",
+   "desde": 2653,
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/parque-meneses-edificio-b/5006/",
+   "agregado": "2026-12-14",
+   "m2": "39–55",
+   "ufm2": 68.0,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 4,
+    "metro": 3,
+    "precio": 4
+   },
+   "puntaje": 3.8,
+   "nota": "Muy buen UF/m² en Ñuñoa · inmediata · sin subsidio a la tasa · metro por confirmar"
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Marathon",
+   "inmobiliaria": "Socovesa",
+   "desde": 2850,
+   "entrega": "Futura",
+   "tasa": true,
+   "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/marathon/9637/",
+   "agregado": "2026-12-14",
+   "m2": "40–80",
+   "ufm2": 71.2,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 4,
+    "metro": 4,
+    "precio": 2.5
+   },
+   "puntaje": 3.55,
+   "nota": "Socovesa (buena calidad) cerca del Estadio Nacional · entrega futura: sin exención de IVA"
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Edificio Zañartu Plaza",
+   "inmobiliaria": "Absal",
+   "desde": 2886,
+   "entrega": "Futura",
+   "tasa": true,
+   "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/edificio-zanartu-plaza/9194/",
+   "agregado": "2026-12-14",
+   "m2": "37–61",
+   "ufm2": 78.0,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 4,
+    "metro": 3,
+    "precio": 2.5
+   },
+   "puntaje": 3.35,
+   "nota": "Barrio Zañartu · entrega futura: sin IVA exento"
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Guillermo Mann 1305",
+   "inmobiliaria": "Pilares",
+   "desde": 2990,
+   "entrega": "Inmediata",
+   "tasa": true,
+   "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/guillermo-mann-1305/7851/",
+   "agregado": "2026-12-14",
+   "m2": "41–79",
+   "ufm2": 72.9,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 4,
+    "metro": 4,
+    "precio": 4
+   },
+   "puntaje": 4.0,
+   "nota": "Sector Rodrigo de Araya/Ñuble (L5–L6) · entrega inmediata · buen rango de tamaños para 2 dormitorios"
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Copper",
+   "inmobiliaria": "AVSA",
+   "desde": 3220,
+   "entrega": "Inmediata",
+   "tasa": true,
+   "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/copper/5303/",
+   "agregado": "2026-12-14",
+   "m2": "48–52",
+   "ufm2": 67.1,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 4,
+    "metro": 3,
+    "precio": 5
+   },
+   "puntaje": 4.1,
+   "nota": "Unidades más grandes (48–52 m²) al menor UF/m² de Ñuñoa · entrega inmediata (opción IVA exento) · metro por confirmar"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Edificio Quilín Plaza",
+   "inmobiliaria": "Absal",
+   "desde": 2633,
+   "entrega": "Futura",
+   "tasa": true,
+   "url": "https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/edificio-quilin-plaza/9195/",
+   "agregado": "2026-12-14",
+   "m2": "34–60",
+   "ufm2": 77.4,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 3,
+    "metro": 5,
+    "precio": 2.5
+   },
+   "puntaje": 3.55,
+   "nota": "Junto a metro Quilín (L4) y la futura Línea 8 por Av. Macul (plusvalía) · entrega futura: sin IVA exento"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Macul Oriente",
+   "inmobiliaria": "Copahue",
+   "desde": 2800,
+   "entrega": "Inmediata",
+   "tasa": true,
+   "url": "https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/macul-oriente/7487/",
+   "agregado": "2026-12-14",
+   "m2": "31–61",
+   "ufm2": 90.3,
+   "pts": {
+    "plusvalia": 3,
+    "vida": 3,
+    "metro": 3,
+    "precio": 2
+   },
+   "puntaje": 2.7,
+   "nota": "Unidades de entrada chicas (31 m²) con UF/m² alto"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Urbano Mackenna",
+   "inmobiliaria": "Nueva Cordillera",
+   "desde": 2940,
+   "entrega": "Futura",
+   "tasa": true,
+   "url": "https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/urbano-mackenna/9067/",
+   "agregado": "2026-12-14",
+   "m2": "41–61",
+   "ufm2": 71.7,
+   "pts": {
+    "plusvalia": 3,
+    "vida": 2,
+    "metro": 4,
+    "precio": 2.5
+   },
+   "puntaje": 2.85,
+   "nota": "Eje Vicuña Mackenna (L5 cerca, pero avenida ruidosa) · entrega futura"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Exequiel",
+   "inmobiliaria": "Paz",
+   "desde": 3033,
+   "entrega": "Inmediata",
+   "tasa": true,
+   "url": "https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/exequiel/8263/",
+   "agregado": "2026-12-14",
+   "m2": "37–82",
+   "ufm2": 82.0,
+   "pts": {
+    "plusvalia": 3,
+    "vida": 3,
+    "metro": 3,
+    "precio": 3
+   },
+   "puntaje": 3.0,
+   "nota": "Eje Exequiel Fernández · inmediata · UF/m² medio"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Edificio Urban Up",
+   "inmobiliaria": "Procasa",
+   "desde": 3194,
+   "entrega": "Inmediata",
+   "tasa": true,
+   "url": "https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/edificio-urban-up/6279/",
+   "agregado": "2026-12-14",
+   "m2": "53–61",
+   "ufm2": 60.3,
+   "pts": {
+    "plusvalia": 3,
+    "vida": 3,
+    "metro": 3,
+    "precio": 5
+   },
+   "puntaje": 3.6,
+   "nota": "El mejor UF/m² de la lista y deptos de 2D · Macul tiene menos plusvalía que Ñuñoa · metro por confirmar"
+  }
+ ],
+ "buscadores": [
+  [
+   "Ñuñoa · Enlace Inmobiliario",
+   "https://www.enlaceinmobiliario.cl/metropolitano/listado/region-metropolitana/nunoa/"
   ],
-  "buscadores": [
-    ["Ñuñoa · Enlace Inmobiliario","https://www.enlaceinmobiliario.cl/metropolitano/listado/region-metropolitana/nunoa/"],
-    ["Macul · con subsidio (Enlace)","https://www.enlaceinmobiliario.cl/metropolitano/listado/region-metropolitana/macul/departamento/superficie/precios/dormitorios/subsidio/"],
-    ["Providencia · subsidio Minvu (Portal Inmobiliario)","https://www.portalinmobiliario.com/venta/departamento/profesional/providencia-metropolitana/_MINVU*SUBSIDY_8034723"],
-    ["Proyectos con subsidio · BancoEstado","https://bancoestado.enlaceinmobiliario.cl/listado/region-metropolitana/propiedades/todas/superficie/precios/dormitorios/subsidio"]
+  [
+   "Macul · con subsidio (Enlace)",
+   "https://www.enlaceinmobiliario.cl/metropolitano/listado/region-metropolitana/macul/departamento/superficie/precios/dormitorios/subsidio/"
+  ],
+  [
+   "Providencia · subsidio Minvu (Portal Inmobiliario)",
+   "https://www.portalinmobiliario.com/venta/departamento/profesional/providencia-metropolitana/_MINVU*SUBSIDY_8034723"
+  ],
+  [
+   "Proyectos con subsidio · BancoEstado",
+   "https://bancoestado.enlaceinmobiliario.cl/listado/region-metropolitana/propiedades/todas/superficie/precios/dormitorios/subsidio"
   ]
+ ],
+ "ranking": "Puntaje 1–5: plusvalía 30% · calidad de vida 20% · cercanía a metro 20% · precio/calidad 30% (UF/m², tamaño, y entrega inmediata por la exención de IVA). Evaluación propia con datos públicos; la ubicación exacta y el metro de varios se confirman al cotizar.",
+ "financiamiento": {
+  "uf_clp": 41500,
+  "credito_max": 0.9,
+  "ds1_subsidio_uf": 400,
+  "ds1_ahorro_min_uf": 200,
+  "nota": "Pie sobre el precio 'desde' (unidad más barata). FOGAES: crédito hasta 90% → pie 10%. DS1 Tramo 4.000: subsidio fijo de 400 UF (viviendas de 2.200 a 4.000 UF) + tu ahorro mínimo de 200 UF; el banco financia el resto. En papel todos califican (nuevos y ≤ 4.000 UF); la aceptación del DS1 y FOGAES se confirma con la inmobiliaria y el banco. Suma ~2–3% de gastos operacionales (notaría, CBR, tasación)."
+ }
 }
