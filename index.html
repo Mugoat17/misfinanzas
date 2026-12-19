@@ -15,7 +15,7 @@
 <script>
 /* Mis Finanzas en GitHub Pages: reemplaza google.script.run por llamadas a la API de Apps Script */
 window.MF_API = "https://script.google.com/macros/s/AKfycbzOKINMfOnmsswO-fRz6DSMw8KZnthPzPzbpmkLAP1lsN0MbICcsejursnOXVp3t6NZ/exec";
-window.MF_VERSION = "2026.12.14-2010";
+window.MF_VERSION = "2026.12.19-1530";
 (function(){
   if (window.google && google.script) return;
   try { if (/[?&]nuevaclave/.test(location.search)) { localStorage.removeItem('mfToken'); history.replaceState(null, '', location.pathname); } } catch(e) {}   // ?nuevaclave → vuelve a pedir la clave
@@ -1232,6 +1232,16 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.se
         </div>
         <div class="cuadro" data-id="vpDona" data-w="4" data-nombre="En qué se va">
           <div class="panel"><h2>¿En qué se va el viaje?</h2><div class="chart" style="height:170px"><canvas id="cVpDona"></canvas></div><ul class="leyenda" id="vpLey"></ul></div>
+        </div>
+        <div class="cuadro" data-id="vpPrev" data-w="12" data-nombre="Compras previas al viaje">
+          <div class="panel"><h2 class="izq" style="margin:0">🛍️ Compras previas al viaje</h2><div class="fact-sub" id="vpPrevSub" style="margin:2px 0 6px"></div>
+            <div class="vp-kpis" style="grid-template-columns:repeat(3,1fr);height:auto">
+              <div class="kpi exp noSpark"><div class="kh">Budget</div><div class="kv" id="vpPrevTot"></div></div>
+              <div class="kpi disp noSpark"><div class="kh">Gastado</div><div class="kv" id="vpPrevGas"></div><div class="ks" id="vpPrevN"></div></div>
+              <div class="kpi sav noSpark"><div class="kh">Te queda</div><div class="kv" id="vpPrevQue"></div><div class="ks" id="vpPrevQueS"></div></div>
+            </div>
+            <div class="barra"><b id="vpPrevBar"></b></div>
+            <div id="vpPrevLista"></div></div>
         </div>
         <div class="cuadro" data-id="vpTabla" data-w="12" data-nombre="Presupuesto (tabla)">
           <div class="panel"><div class="vp-tit"><h2 class="izq" style="margin:0">Presupuesto del viaje</h2>
@@ -2794,7 +2804,20 @@ function vpFecha(f){ if(!f) return '—'; const[y,m,d]=f.split('-'); return d?`$
 const vpN=s=>normCat(String(s||'')).replace(/\(.*?\)/g,' ').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
 /* ¿Esta fila del plan corresponde a este concepto? (mismo nombre, o uno empieza con el otro: "Pasajes" ↔ "Pasajes (máx. 800 USD c/u)") */
 const vpMatch=(a,b)=>{ const x=vpN(a), y=vpN(b); return !!x&&!!y&&(x===y||x.startsWith(y)||y.startsWith(x)); };
+/* Budget de compras previas al viaje: compras con categoría "Compras previas viaje" (se marcan con ✎). Lo que sobre va al depa. */
+const PREVIAS={monto:500000,cat:'Compras previas viaje',nota:'Budget del reembolso de la Clínica Alemana (llega a inicios de enero) · lo que sobre va al ahorro del depa · para sumar una compra: ✎ → categoría «Compras previas viaje»'};
+function rPrevias(){ if(!$('vpPrevLista')||!D||!D.movimientos) return;
+  const L=D.movimientos.filter(m=>catDe(m)===PREVIAS.cat).sort((a,b)=>String(b.fecha).localeCompare(String(a.fecha)));
+  const g=suma(L,m=>m.valor), q=PREVIAS.monto-g, p=Math.min(1,g/PREVIAS.monto);
+  $('vpPrevSub').textContent=PREVIAS.nota;
+  $('vpPrevTot').textContent=CLP(PREVIAS.monto); $('vpPrevGas').textContent=CLP(g); $('vpPrevN').textContent=L.length+' compra'+(L.length!==1?'s':'');
+  $('vpPrevQue').textContent=CLP(Math.max(0,q)); $('vpPrevQueS').textContent=q<0?'te pasaste en '+CLP(-q):'sin usar → al depa';
+  $('vpPrevBar').style.width=(p*100)+'%'; $('vpPrevBar').style.background=q<0?'var(--exp)':'';
+  $('vpPrevLista').innerHTML=L.length?L.map(m=>`<div class="pd" style="display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)"><span>${esc(m.compra)} · ${fechaCorta(String(m.fecha))}<button class="bt-ed" data-ed="${D.movimientos.indexOf(m)}" title="Editar nombre y categoría">✎</button></span><b>${CLP(m.valor)}</b></div>`).join(''):'<div class="vacio">Aún no hay compras en este budget.</div>';
+  $('vpPrevLista').querySelectorAll('.bt-ed').forEach(b=>b.onclick=ev=>{ev.preventDefault(); ev.stopPropagation(); abrirEditor(D.movimientos[+b.dataset.ed]);});
+}
 function rPlanViaje(){
+  rPrevias();
   const V=D.viaje;
   if(!V){ $('vpTabla').innerHTML='<tbody><tr><td class="vacio">Falta el archivo <b>Viaje.gs</b> en Apps Script, o las hojas Viaje / Viaje plan.</td></tr></tbody>'; return; }
   const c=V.cfg, items=V.items, plan=V.plan, dol=vpDolar();
@@ -3340,7 +3363,7 @@ function rPendientes(){
   });
 }
 /* ================= CATEGORÍAS ================= */
-const CAT={'Comida y delivery':['🍔','#f97316'],'Supermercado':['🛒','#16a34a'],'Transporte':['🚌','#0ea5e9'],'Viajes':['✈️','#6366f1'],
+const CAT={'Compras previas viaje':['🛍️','#ec4899'],'Comida y delivery':['🍔','#f97316'],'Supermercado':['🛒','#16a34a'],'Transporte':['🚌','#0ea5e9'],'Viajes':['✈️','#6366f1'],
   'Suscripciones':['📺','#a855f7'],'Deporte':['🏋️','#14b8a6'],'Ropa y calzado':['👕','#ec4899'],'Cuidado personal':['💄','#f472b6'],
   'Salud':['💊','#ef4444'],'Compras online':['📦','#eab308'],'Tecnología':['💻','#64748b'],'Hogar':['🏠','#84cc16'],'Entretención':['🎬','#8b5cf6'],
   'Regalos':['🎁','#f43f5e'],'Trámites':['📄','#78716c'],'Efectivo':['💵','#22c55e'],'Transferencias':['🔁','#3b82f6'],'Comisiones':['🏦','#94a3b8'],
