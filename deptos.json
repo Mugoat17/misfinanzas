@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-23",
  "criterio": "Fuente principal: Portal Inmobiliario y TOCTOC (más Enlace Inmobiliario y el grupo de WhatsApp). Departamentos nuevos de 1D+1B o 2D+1B (sin estudios) ≤ 3.300 UF en Ñuñoa, Macul y Providencia, compatibles con DS1 Tramo 4.000 y FOGAES. 'Desde' es la unidad más barata publicada; los precios con ~ son estimados (UF/m² × 35 m² para 1D o 47 m² para 2D): confirmar al cotizar. En Providencia no hay proyectos nuevos bajo 3.600 UF.",
  "opciones": [
   {
@@ -311,11 +311,6 @@
      "uf": 3026,
      "m2": 31,
      "est": false
-    },
-    "2D1B": {
-     "uf": 4590,
-     "m2": 47,
-     "est": true
     }
    },
    "entrega": "Inmediata",
@@ -337,7 +332,7 @@
     "bono2D": 0
    },
    "puntaje": 3.2,
-   "nota": "Zañartu 1680 · Estadio Nacional"
+   "nota": "Zañartu 1680 · Estadio Nacional · Sus 2D son 2 baños (sin 2D1B)"
   },
   {
    "comuna": "Ñuñoa",
@@ -651,11 +646,6 @@
      "uf": 2886,
      "m2": 37,
      "est": false
-    },
-    "2D1B": {
-     "uf": 3900,
-     "m2": 50,
-     "est": true
     }
    },
    "entrega": "Futura",
@@ -677,7 +667,7 @@
     "bono2D": 0
    },
    "puntaje": 3.65,
-   "nota": "Zañartu · Estadio Nacional"
+   "nota": "Zañartu · Estadio Nacional · Sus 2D son 2 baños (sin 2D1B)"
   },
   {
    "comuna": "Macul",
@@ -721,11 +711,11 @@
    "comuna": "Macul",
    "proyecto": "Edificio Terra Nueva",
    "inmobiliaria": "Terrafirme",
-   "desde": 2840,
+   "desde": 2672,
    "tipos": {
     "1D1B": {
-     "uf": 2840,
-     "m2": 35,
+     "uf": 2672,
+     "m2": 41.3,
      "est": false
     },
     "2D1B": {
@@ -740,31 +730,32 @@
    "agregado": "2026-12-14",
    "fuente": [
     "Portal",
-    "TOCTOC"
+    "TOCTOC",
+    "Enlace"
    ],
    "m2": "35–70",
-   "ufm2": 81.1,
+   "ufm2": 76.3,
    "pts": {
     "plusvalia": 3,
     "vida": 3,
     "metro": 3,
-    "precio": 4,
-    "precio_base": 4,
+    "precio": 4.5,
+    "precio_base": 4.5,
     "bono2D": 0
    },
-   "puntaje": 3.3,
-   "nota": "Monseñor Carlos Casanueva 3130 · Campus San Joaquín · TOCTOC: desde 3.566 UF"
+   "puntaje": 3.45,
+   "nota": "Monseñor Carlos Casanueva 3130 · Campus San Joaquín · Enlace: 1D desde 2.672 UF (41,3 m²) · Portal: 2.840 UF (35 m²) · TOCTOC: desde 3.566 UF"
   },
   {
    "comuna": "Macul",
    "proyecto": "Edificio Vicuña Mackenna 3826",
    "inmobiliaria": "Terrafirme",
-   "desde": 3130,
+   "desde": 2476,
    "tipos": {
     "1D1B": {
-     "uf": 3130,
-     "m2": 35,
-     "est": true
+     "uf": 2476,
+     "m2": 34,
+     "est": false
     },
     "2D1B": {
      "uf": 4200,
@@ -778,20 +769,21 @@
    "agregado": "2026-12-14",
    "fuente": [
     "Portal",
-    "TOCTOC"
+    "TOCTOC",
+    "Enlace"
    ],
-   "m2": "27–67",
-   "ufm2": 89.3,
+   "m2": "34–68",
+   "ufm2": 72.8,
    "pts": {
     "plusvalia": 4,
     "vida": 2,
     "metro": 4,
-    "precio": 2.5,
-    "precio_base": 2.5,
+    "precio": 5,
+    "precio_base": 5,
     "bono2D": 0
    },
-   "puntaje": 3.15,
-   "nota": "Av. Vicuña Mackenna 3826 · Metro Carlos Valdovinos · Pronta entrega · TOCTOC: desde 2.443 UF"
+   "puntaje": 3.9,
+   "nota": "Av. Vicuña Mackenna 3826 · Metro Carlos Valdovinos · Pronta entrega (Enlace lo marca Futura) · Enlace: desde 2.476 UF · TOCTOC: desde 2.443 UF"
   },
   {
    "comuna": "Macul",
@@ -1135,7 +1127,7 @@
   {
    "comuna": "Macul",
    "proyecto": "Macul Urbano",
-   "inmobiliaria": "",
+   "inmobiliaria": "ICOM",
    "desde": 2750,
    "tipos": {
     "1D1B": {
@@ -1144,9 +1136,9 @@
      "est": false
     },
     "2D1B": {
-     "uf": 4170,
-     "m2": 47,
-     "est": true
+     "uf": 3835,
+     "m2": 51.4,
+     "est": false
     }
    },
    "entrega": "Futura",
@@ -1154,7 +1146,8 @@
    "url": "https://www.portalinmobiliario.com/MLC-1568725024-macul-urbano-_JM",
    "agregado": "2026-12-14",
    "fuente": [
-    "Portal"
+    "Portal",
+    "Búsqueda"
    ],
    "m2": "31–68",
    "ufm2": 88.7,
@@ -1167,7 +1160,7 @@
     "bono2D": 0
    },
    "puntaje": 2.85,
-   "nota": "Arturo Gozalvez 3250 · Villa Macul · Venta en blanco"
+   "nota": "Arturo Gozalvez 3250 · Metro Quilín (L8 futura) · Venta en blanco, entrega 2027 · ICOM: 2D1B desde 3.835 UF (51,4 m²), 1D desde 2.851 UF (fichas desde 3.355)"
   },
   {
    "comuna": "Macul",
@@ -1433,12 +1426,12 @@
    "comuna": "Macul",
    "proyecto": "Edificio Quilín Plaza",
    "inmobiliaria": "Absal",
-   "desde": 2710,
+   "desde": 2633,
    "tipos": {
     "1D1B": {
-     "uf": 2710,
-     "m2": 35,
-     "est": true
+     "uf": 2633,
+     "m2": 33.8,
+     "est": false
     },
     "2D1B": {
      "uf": 3640,
@@ -1454,7 +1447,7 @@
     "Enlace"
    ],
    "m2": "34–60",
-   "ufm2": 77.4,
+   "ufm2": 77.9,
    "pts": {
     "plusvalia": 4,
     "vida": 3,
@@ -1464,7 +1457,7 @@
     "bono2D": 0
    },
    "puntaje": 3.65,
-   "nota": "Av. Quilín · Metro Quilín"
+   "nota": "Av. Quilín · Metro Quilín · Enlace: desde 2.633 UF (antes 2.710)"
   },
   {
    "comuna": "Macul",
@@ -1636,6 +1629,140 @@
    "fuente": [
     "WhatsApp"
    ]
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Edificio Nueva Ñuñoa",
+   "inmobiliaria": "Aconcagua",
+   "desde": 2690,
+   "tipos": {
+    "1D1B": {
+     "uf": 2690,
+     "m2": 29.2,
+     "est": false
+    },
+    "2D1B": {
+     "uf": 4131,
+     "m2": 47.4,
+     "est": false
+    }
+   },
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/edificio-nueva-nunoa/7902/",
+   "agregado": "2026-12-23",
+   "fuente": [
+    "Enlace",
+    "Búsqueda"
+   ],
+   "m2": "29–56",
+   "ufm2": 92.2,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 4,
+    "metro": 3,
+    "precio": 2.5,
+    "precio_base": 2.5,
+    "bono2D": 0
+   },
+   "puntaje": 3.35,
+   "nota": "Gaspar Villarroel 1840 · Entrega inmediata · 1D desde 2.690 UF (29 m²), 1D 34,8 m² desde 2.980 UF · 2D1B desde 4.131 UF (47,4 m²)"
+  },
+  {
+   "comuna": "Ñuñoa",
+   "proyecto": "Edificio Zañartu 1179",
+   "inmobiliaria": "Moller",
+   "desde": 2454,
+   "tipos": {
+    "1D1B": {
+     "uf": 2454,
+     "m2": 30.1,
+     "est": false
+    }
+   },
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://www.enlaceinmobiliario.cl/metropolitano/nunoa/departamento/edificio-zanartu-1179/9339/",
+   "agregado": "2026-12-23",
+   "fuente": [
+    "Enlace"
+   ],
+   "m2": "30–58",
+   "ufm2": 81.5,
+   "pts": {
+    "plusvalia": 4,
+    "vida": 4,
+    "metro": 3,
+    "precio": 4,
+    "precio_base": 4,
+    "bono2D": 0
+   },
+   "puntaje": 3.8,
+   "nota": "Zañartu 1179 · Entrega inmediata · Enlace: desde 2.454 UF (1D 30,1 m²) · sus 2D son 2 baños"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Macul Oriente",
+   "inmobiliaria": "Copahue",
+   "desde": 2800,
+   "tipos": {
+    "1D1B": {
+     "uf": 2800,
+     "m2": 30.9,
+     "est": false
+    }
+   },
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/macul-oriente/7487/",
+   "agregado": "2026-12-23",
+   "fuente": [
+    "Enlace"
+   ],
+   "m2": "31–61",
+   "ufm2": 90.6,
+   "pts": {
+    "plusvalia": 3,
+    "vida": 3,
+    "metro": 3,
+    "precio": 3,
+    "precio_base": 3,
+    "bono2D": 0
+   },
+   "puntaje": 3.0,
+   "nota": "Dirección no informada en Enlace · Entrega inmediata · desde 2.800 UF · Torre I (entrega futura) desde 2.811 UF (31–68 m²)"
+  },
+  {
+   "comuna": "Macul",
+   "proyecto": "Edificio Missouri 3885",
+   "inmobiliaria": "Larraín Prieto",
+   "desde": 2800,
+   "tipos": {
+    "1D1B": {
+     "uf": 2800,
+     "m2": 32.7,
+     "est": false
+    }
+   },
+   "entrega": "Inmediata",
+   "tasa": false,
+   "url": "https://www.enlaceinmobiliario.cl/metropolitano/macul/departamento/edificio-missouri-3885/8848/",
+   "agregado": "2026-12-23",
+   "fuente": [
+    "Enlace"
+   ],
+   "m2": "33",
+   "ufm2": 85.5,
+   "pts": {
+    "plusvalia": 3,
+    "vida": 3,
+    "metro": 3,
+    "precio": 3.5,
+    "precio_base": 3.5,
+    "bono2D": 0
+   },
+   "puntaje": 3.15,
+   "nota": "Missouri 3885 · Entrega inmediata · solo 1D (32,7 m²) desde 2.800 UF"
   }
  ],
  "buscadores": [
@@ -1687,5 +1814,5 @@
    "Macul": "https://www.enlaceinmobiliario.cl/metropolitano/listado/region-metropolitana/macul/departamento/superficie/precios/dormitorios/subsidio/"
   }
  },
- "fuentes_fecha": "14-12-2026"
+ "fuentes_fecha": "23-12-2026"
 }
